@@ -1,0 +1,1541 @@
+﻿Log file open, 07/05/26 08:42:14
+LogWindows: Failed to load 'aqProf.dll' (GetLastError=126)
+LogWindows: File 'aqProf.dll' does not exist
+LogWindows: Failed to load 'VtuneApi.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi.dll' does not exist
+LogWindows: Failed to load 'VtuneApi32e.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi32e.dll' does not exist
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogInit: Display: Running engine for game: model
+LogPlatformFile: Not using cached read wrapper
+LogTaskGraph: Started task graph with 5 named threads and 23 total threads with 3 sets of task threads.
+LogStats: Stats thread started at 0.379810
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: +8:00, Platform Override: ''
+LogInit: Display: Loading text-based GConfig....
+LogPluginManager: Mounting plugin MeshPainting
+LogPluginManager: Mounting plugin XGEController
+LogPluginManager: Mounting plugin Paper2D
+LogPluginManager: Mounting plugin LiveLink
+LogPluginManager: Mounting plugin CameraShakePreviewer
+LogPluginManager: Mounting plugin GameplayCameras
+LogPluginManager: Mounting plugin AnimationSharing
+LogPluginManager: Mounting plugin CLionSourceCodeAccess
+LogPluginManager: Mounting plugin CodeLiteSourceCodeAccess
+LogPluginManager: Mounting plugin GitSourceControl
+LogPluginManager: Mounting plugin KDevelopSourceCodeAccess
+LogPluginManager: Mounting plugin NullSourceCodeAccess
+LogPluginManager: Mounting plugin PerforceSourceControl
+LogPluginManager: Mounting plugin PixWinPlugin
+LogPluginManager: Mounting plugin PlasticSourceControl
+LogPluginManager: Mounting plugin PropertyAccessNode
+LogPluginManager: Mounting plugin PluginUtils
+LogPluginManager: Mounting plugin RiderSourceCodeAccess
+LogPluginManager: Mounting plugin SubversionSourceControl
+LogPluginManager: Mounting plugin TextureFormatOodle
+LogPluginManager: Mounting plugin UObjectPlugin
+LogPluginManager: Mounting plugin VisualStudioCodeSourceCodeAccess
+LogPluginManager: Mounting plugin VisualStudioSourceCodeAccess
+LogPluginManager: Mounting plugin AssetManagerEditor
+LogPluginManager: Mounting plugin XCodeSourceCodeAccess
+LogPluginManager: Mounting plugin CryptoKeys
+LogPluginManager: Mounting plugin CurveEditorTools
+LogPluginManager: Mounting plugin FacialAnimation
+LogPluginManager: Mounting plugin GameplayTagsEditor
+LogPluginManager: Mounting plugin GeometryMode
+LogPluginManager: Mounting plugin MaterialAnalyzer
+LogPluginManager: Mounting plugin DataValidation
+LogPluginManager: Mounting plugin MacGraphicsSwitching
+LogPluginManager: Mounting plugin MobileLauncherProfileWizard
+LogPluginManager: Mounting plugin PluginBrowser
+LogPluginManager: Mounting plugin SpeedTreeImporter
+LogPluginManager: Mounting plugin OodleData
+LogPluginManager: Mounting plugin OodleNetwork
+LogPluginManager: Mounting plugin DatasmithContent
+LogPluginManager: Mounting plugin VariantManagerContent
+LogPluginManager: Mounting plugin AlembicImporter
+LogPluginManager: Mounting plugin AutomationUtils
+LogPluginManager: Mounting plugin BackChannel
+LogPluginManager: Mounting plugin ChaosCloth
+LogPluginManager: Mounting plugin ChaosEditor
+LogPluginManager: Mounting plugin ChaosClothEditor
+LogPluginManager: Mounting plugin ChaosNiagara
+LogPluginManager: Mounting plugin ChaosSolverPlugin
+LogPluginManager: Mounting plugin CharacterAI
+LogPluginManager: Mounting plugin GeometryCache
+LogPluginManager: Mounting plugin GeometryProcessing
+LogPluginManager: Mounting plugin GeometryCollectionPlugin
+LogPluginManager: Mounting plugin Niagara
+LogPluginManager: Mounting plugin PlatformCrypto
+LogPluginManager: Mounting plugin ProxyLODPlugin
+LogPluginManager: Mounting plugin MotoSynth
+LogPluginManager: Mounting plugin OpenImageDenoise
+LogPluginManager: Mounting plugin PlanarCut
+LogPluginManager: Mounting plugin PythonScriptPlugin
+LogPluginManager: Mounting plugin SkeletalReduction
+LogPluginManager: Mounting plugin LuminPlatformFeatures
+LogPluginManager: Mounting plugin MagicLeap
+LogPluginManager: Mounting plugin MagicLeapLightEstimation
+LogPluginManager: Mounting plugin MagicLeapMedia
+LogPluginManager: Mounting plugin MagicLeapPassableWorld
+LogPluginManager: Mounting plugin MLSDK
+LogPluginManager: Mounting plugin AndroidMedia
+LogPluginManager: Mounting plugin AvfMedia
+LogPluginManager: Mounting plugin ImgMedia
+LogPluginManager: Mounting plugin MediaPlayerEditor
+LogPluginManager: Mounting plugin WebMMedia
+LogPluginManager: Mounting plugin WmfMedia
+LogPluginManager: Mounting plugin MediaCompositing
+LogPluginManager: Mounting plugin UdpMessaging
+LogPluginManager: Mounting plugin TcpMessaging
+LogPluginManager: Mounting plugin ActorSequence
+LogPluginManager: Mounting plugin LevelSequenceEditor
+LogPluginManager: Mounting plugin MatineeToLevelSequence
+LogPluginManager: Mounting plugin OnlineSubsystem
+LogPluginManager: Mounting plugin OnlineSubsystemNull
+LogPluginManager: Mounting plugin TemplateSequence
+LogPluginManager: Mounting plugin OnlineSubsystemUtils
+LogPluginManager: Mounting plugin LauncherChunkInstaller
+LogPluginManager: Mounting plugin ActorLayerUtilities
+LogPluginManager: Mounting plugin AndroidMoviePlayer
+LogPluginManager: Mounting plugin AndroidPermission
+LogPluginManager: Mounting plugin AndroidDeviceProfileSelector
+LogPluginManager: Mounting plugin AppleImageUtils
+LogPluginManager: Mounting plugin ArchVisCharacter
+LogPluginManager: Mounting plugin AppleMoviePlayer
+LogPluginManager: Mounting plugin AssetTags
+LogPluginManager: Mounting plugin AudioCapture
+LogPluginManager: Mounting plugin AudioSynesthesia
+LogPluginManager: Mounting plugin ChunkDownloader
+LogPluginManager: Mounting plugin CableComponent
+LogPluginManager: Mounting plugin CustomMeshComponent
+LogPluginManager: Mounting plugin EditableMesh
+LogPluginManager: Mounting plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting plugin GooglePAD
+LogPluginManager: Mounting plugin GoogleCloudMessaging
+LogPluginManager: Mounting plugin IOSDeviceProfileSelector
+LogPluginManager: Mounting plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting plugin LocationServicesBPLibrary
+LogPluginManager: Mounting plugin MobilePatchingUtils
+LogPluginManager: Mounting plugin OpenXR
+LogPluginManager: Mounting plugin OpenXREyeTracker
+LogPluginManager: Mounting plugin OpenXRHandTracking
+LogPluginManager: Mounting plugin PhysXVehicles
+LogPluginManager: Mounting plugin ScreenshotTools
+LogPluginManager: Mounting plugin PostSplashScreen
+LogPluginManager: Mounting plugin ProceduralMeshComponent
+LogPluginManager: Mounting plugin PropertyAccessEditor
+LogPluginManager: Mounting plugin RuntimePhysXCooking
+LogPluginManager: Mounting plugin SignificanceManager
+LogPluginManager: Mounting plugin SoundFields
+LogPluginManager: Mounting plugin Synthesis
+LogPluginManager: Mounting plugin WebMMoviePlayer
+LogPluginManager: Mounting plugin WindowsMoviePlayer
+LogPluginManager: Mounting plugin Takes
+LogPluginManager: Mounting plugin AISupport
+LogPluginManager: Mounting plugin EnvironmentQueryEditor
+LogPluginManager: Mounting plugin LightPropagationVolume
+LogPluginManager: Mounting plugin ContentBrowserAssetDataSource
+LogPluginManager: Mounting plugin ContentBrowserClassDataSource
+LogPluginManager: Mounting plugin ContentBrowserFileDataSource
+LogPluginManager: Mounting plugin OnlineSubsystemGooglePlay
+LogPluginManager: Mounting plugin OnlineSubsystemIOS
+LogPluginManager: Mounting plugin OculusVR
+LogPluginManager: Mounting plugin SteamVR
+PixWinPlugin: PIX capture plugin failed to initialize! Check that the process is launched from PIX.
+LogLuminAPIImpl: Warning: MLSDK not found.  This likely means the MLSDK environment variable is not set.
+LogInit: Using libcurl 7.55.1-DEV
+LogInit:  - built for x86_64-pc-win32
+LogInit:  - supports SSL with OpenSSL/1.1.1
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_IDN
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogOnline: OSS: Creating online subsystem instance for: NULL
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+LogOculusPluginWrapper: OculusPlugin initialized successfully
+LogHMD: Failed initializing OVRPlugin 1.59.0
+LogInit: Build: ++UE4+Release-4.27-CL-18319896
+LogInit: Engine Version: 4.27.2-18319896+++UE4+Release-4.27
+LogInit: Compatible Engine Version: 4.27.0-17155196+++UE4+Release-4.27
+LogInit: Net CL: 17155196
+LogInit: OS: Windows 10 (Release 2009) (), CPU: Intel(R) Xeon(R) CPU E3-1231 v3 @ 3.40GHz, GPU: NVIDIA GeForce GTX 1660
+LogInit: Compiled (64-bit): Nov 30 2021 07:12:08
+LogInit: Compiled with Visual C++: 19.24.28315.00
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE4+Release-4.27
+LogInit: Command Line: 
+LogInit: Base Directory: C:/Program Files/Epic Games/UE_4.27/Engine/Binaries/Win64/
+LogInit: Allocator: TBB
+LogInit: Installed Engine Build: 1
+LogDevObjectVersion: Number of dev versions registered: 29
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 40
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 3
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 14
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 45
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 13
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 15
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 47
+LogDevObjectVersion:   FortniteRelease (E7086368-6B23-4C58-8439-1B7016265E91): 1
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 10
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 41
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogDevObjectVersion:   Dev-VirtualProduction (64F58936-FD1B-42BA-BA96-7289D5D0FA4E): 1
+LogDevObjectVersion:   Dev-MediaFramework (6F0ED827-A609-4895-9C91-998D90180EA4): 2
+LogInit: Presizing for max 25165824 objects, including 0 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Engine.ini]
+LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+LogInit: Object subsystem initialized
+LogConfig: Setting CVar [[con.DebugEarlyDefault:1]]
+LogConfig: Setting CVar [[r.setres:1280x720]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[r.VSync:0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[r.RHICmdBypass:0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Engine.ini]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[r.GPUCrashDebugging:0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[r.AllowGlobalClipPlane:1]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Engine.ini]
+[2026.07.05-00.42.16:125][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Engine.ini]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Engine.ini]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.FlushStreamingOnGC:0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.AllowParallelGC:1]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.MaxObjectsInEditor:25165824]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.CreateGCClusters:1]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.MinGCClusterSize:5]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.ActorClusteringEnabled:0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.BlueprintClusteringEnabled:0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.UseDisregardForGCOnDedicatedServers:0]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Setting CVar [[gc.MultithreadedDestructionEnabled:1]]
+[2026.07.05-00.42.16:125][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Engine.ini]
+[2026.07.05-00.42.16:125][  0]LogConfig: Applying CVar settings from Section [/Script/UnrealEd.CookerSettings] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Engine.ini]
+[2026.07.05-00.42.16:135][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.07.05-00.42.16:135][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2026.07.05-00.42.16:136][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2026.07.05-00.42.16:136][  0]LogInit: Selected Device Profile: [Windows]
+[2026.07.05-00.42.16:136][  0]LogInit: Applying CVar settings loaded from the selected device profile: [Windows]
+[2026.07.05-00.42.16:136][  0]LogHAL: Display: Platform has ~ 16 GB [17118175232 / 17179869184 / 16], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.07.05-00.42.16:136][  0]LogInit: Going up to parent DeviceProfile []
+[2026.07.05-00.42.16:137][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.07.05-00.42.16:137][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Scalability.ini]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2026.07.05-00.42.16:138][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2026.07.05-00.42.16:139][  0]LogConfig: Setting CVar [[net.UseAdaptiveNetUpdateFrequency:0]]
+[2026.07.05-00.42.16:139][  0]LogConfig: Setting CVar [[p.chaos.AllowCreatePhysxBodies:1]]
+[2026.07.05-00.42.16:139][  0]LogConfig: Setting CVar [[fx.SkipVectorVMBackendOptimizations:1]]
+[2026.07.05-00.42.16:139][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Engine.ini]
+[2026.07.05-00.42.16:139][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Config/Windows/Editor.ini]
+[2026.07.05-00.42.16:139][  0]LogInit: Computer: 备用机
+[2026.07.05-00.42.16:139][  0]LogInit: User: Administrator
+[2026.07.05-00.42.16:139][  0]LogInit: CPU Page size=4096, Cores=4
+[2026.07.05-00.42.16:139][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2026.07.05-00.42.16:139][  0]LogMemory: Memory total: Physical=15.9GB (16GB approx)
+[2026.07.05-00.42.16:139][  0]LogMemory: Platform Memory Stats for Windows
+[2026.07.05-00.42.16:139][  0]LogMemory: Process Physical Memory: 144.51 MB used, 144.52 MB peak
+[2026.07.05-00.42.16:139][  0]LogMemory: Process Virtual Memory: 126.19 MB used, 126.19 MB peak
+[2026.07.05-00.42.16:139][  0]LogMemory: Physical Memory: 12421.20 MB used,  3903.97 MB free, 16325.16 MB total
+[2026.07.05-00.42.16:139][  0]LogMemory: Virtual Memory: 134196560.00 MB used,  21165.52 MB free, 134217728.00 MB total
+[2026.07.05-00.42.16:141][  0]LogWindows: WindowsPlatformFeatures enabled
+[2026.07.05-00.42.16:272][  0]LogInit: Physics initialised using underlying interface: PhysX
+[2026.07.05-00.42.16:275][  0]LogInit: Using OS detected language (zh-CN).
+[2026.07.05-00.42.16:275][  0]LogInit: Using OS detected locale (zh-CN).
+[2026.07.05-00.42.16:300][  0]LogTextLocalizationManager: No specific localization for 'zh-CN' exists, so the 'zh-Hans' localization will be used.
+[2026.07.05-00.42.16:538][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Editor/zh/Editor.locres' could not be opened for reading!
+[2026.07.05-00.42.16:538][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/EditorTutorials/zh/EditorTutorials.locres' could not be opened for reading!
+[2026.07.05-00.42.16:538][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Keywords/zh/Keywords.locres' could not be opened for reading!
+[2026.07.05-00.42.16:539][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Category/zh/Category.locres' could not be opened for reading!
+[2026.07.05-00.42.16:539][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/ToolTips/zh/ToolTips.locres' could not be opened for reading!
+[2026.07.05-00.42.16:539][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/PropertyNames/zh/PropertyNames.locres' could not be opened for reading!
+[2026.07.05-00.42.16:539][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Engine/zh/Engine.locres' could not be opened for reading!
+[2026.07.05-00.42.16:540][  0]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/OnlineSubsystem/Content/Localization/OnlineSubsystem/zh/OnlineSubsystem.locres' could not be opened for reading!
+[2026.07.05-00.42.16:540][  0]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/OnlineSubsystemUtils/Content/Localization/OnlineSubsystemUtils/zh/OnlineSubsystemUtils.locres' could not be opened for reading!
+[2026.07.05-00.42.16:541][  0]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/Android/OnlineSubsystemGooglePlay/Content/Localization/OnlineSubsystemGooglePlay/zh/OnlineSubsystemGooglePlay.locres' could not be opened for reading!
+[2026.07.05-00.42.16:541][  0]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/IOS/OnlineSubsystemIOS/Content/Localization/OnlineSubsystemIOS/zh/OnlineSubsystemIOS.locres' could not be opened for reading!
+[2026.07.05-00.42.16:617][  0]LogInit: Setting process to per monitor DPI aware
+[2026.07.05-00.42.16:646][  0]LogWindowsTextInputMethodSystem: Display: IME system deactivated.
+[2026.07.05-00.42.16:685][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2026.07.05-00.42.16:685][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2026.07.05-00.42.17:125][  0]LogD3D11RHI: Loaded GFSDK_Aftermath_Lib.x64.dll
+[2026.07.05-00.42.17:131][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2026.07.05-00.42.17:131][  0]LogD3D11RHI: D3D11 min allowed feature level: 11_0
+[2026.07.05-00.42.17:131][  0]LogD3D11RHI: D3D11 max allowed feature level: 11_0
+[2026.07.05-00.42.17:131][  0]LogD3D11RHI: D3D11 adapters:
+[2026.07.05-00.42.17:491][  0]LogD3D11RHI:    0. 'NVIDIA GeForce GTX 1660' (Feature Level 11_0)
+[2026.07.05-00.42.17:491][  0]LogD3D11RHI:       5966/0/8162 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:1, VendorId:0x10de
+[2026.07.05-00.42.17:497][  0]LogD3D11RHI:    1. 'Microsoft Basic Render Driver' (Feature Level 11_0)
+[2026.07.05-00.42.17:497][  0]LogD3D11RHI:       0/0/8162 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1414
+[2026.07.05-00.42.17:698][  0]LogD3D11RHI:    2. 'NVIDIA GeForce GTX 1660' (Feature Level 11_0)
+[2026.07.05-00.42.17:698][  0]LogD3D11RHI:       5966/0/8162 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x10de
+[2026.07.05-00.42.17:888][  0]LogD3D11RHI:    3. 'NVIDIA GeForce GTX 1660' (Feature Level 11_0)
+[2026.07.05-00.42.17:889][  0]LogD3D11RHI:       5966/0/8162 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x10de
+[2026.07.05-00.42.17:889][  0]LogD3D11RHI: Chosen D3D11 Adapter:
+[2026.07.05-00.42.17:889][  0]LogD3D11RHI:     Description : NVIDIA GeForce GTX 1660
+[2026.07.05-00.42.17:889][  0]LogD3D11RHI:     VendorId    : 10de
+[2026.07.05-00.42.17:889][  0]LogD3D11RHI:     DeviceId    : 2184
+[2026.07.05-00.42.17:889][  0]LogD3D11RHI:     SubSysId    : 155119da
+[2026.07.05-00.42.17:889][  0]LogD3D11RHI:     Revision    : 00a1
+[2026.07.05-00.42.17:889][  0]LogD3D11RHI:     DedicatedVideoMemory : 6255804416 bytes
+[2026.07.05-00.42.17:889][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2026.07.05-00.42.17:889][  0]LogD3D11RHI:     SharedSystemMemory : 8559087616 bytes
+[2026.07.05-00.42.17:889][  0]LogD3D11RHI:     AdapterLuid : 0 38632
+[2026.07.05-00.42.17:897][  0]LogD3D11RHI: Creating new Direct3DDevice
+[2026.07.05-00.42.17:897][  0]LogD3D11RHI:     GPU DeviceId: 0x2184 (for the marketing name, search the web for "GPU Device Id")
+[2026.07.05-00.42.17:897][  0]LogWindows: EnumDisplayDevices:
+[2026.07.05-00.42.17:897][  0]LogWindows:    0. 'NVIDIA GeForce GTX 1660' (P:1 D:1)
+[2026.07.05-00.42.17:898][  0]LogWindows:    1. 'NVIDIA GeForce GTX 1660' (P:0 D:0)
+[2026.07.05-00.42.17:899][  0]LogWindows:    2. 'NVIDIA GeForce GTX 1660' (P:0 D:0)
+[2026.07.05-00.42.17:899][  0]LogWindows:    3. 'NVIDIA GeForce GTX 1660' (P:0 D:0)
+[2026.07.05-00.42.17:900][  0]LogWindows:    4. 'OrayIddDriver Device' (P:0 D:0)
+[2026.07.05-00.42.17:901][  0]LogWindows:    5. 'OrayIddDriver Device' (P:0 D:0)
+[2026.07.05-00.42.17:901][  0]LogWindows:    6. 'OrayIddDriver Device' (P:0 D:0)
+[2026.07.05-00.42.17:902][  0]LogWindows:    7. 'OrayIddDriver Device' (P:0 D:0)
+[2026.07.05-00.42.17:903][  0]LogWindows:    8. 'OrayIddDriver Device' (P:0 D:0)
+[2026.07.05-00.42.17:903][  0]LogWindows:    9. 'OrayIddDriver Device' (P:0 D:0)
+[2026.07.05-00.42.17:904][  0]LogWindows:    10. 'OrayIddDriver Device' (P:0 D:0)
+[2026.07.05-00.42.17:905][  0]LogWindows:    11. 'OrayIddDriver Device' (P:0 D:0)
+[2026.07.05-00.42.17:905][  0]LogWindows:    12. 'OrayIddDriver Device' (P:0 D:0)
+[2026.07.05-00.42.17:906][  0]LogWindows:    13. 'OrayIddDriver Device' (P:0 D:0)
+[2026.07.05-00.42.17:906][  0]LogWindows:    14. 'Todesk Virtual Display Adapter' (P:0 D:0)
+[2026.07.05-00.42.17:907][  0]LogWindows:    15. 'Todesk Virtual Display Adapter' (P:0 D:0)
+[2026.07.05-00.42.17:908][  0]LogWindows:    16. 'Todesk Virtual Display Adapter' (P:0 D:0)
+[2026.07.05-00.42.17:909][  0]LogWindows: DebugString: GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter GetVideoDriverDetailsInvalid PrimaryIsNotTheChoosenAdapter FoundDriverCount:4 
+[2026.07.05-00.42.17:909][  0]LogD3D11RHI:     Adapter Name: NVIDIA GeForce GTX 1660
+[2026.07.05-00.42.17:909][  0]LogD3D11RHI:   Driver Version: 595.79 (internal:32.0.15.9579, unified:595.79)
+[2026.07.05-00.42.17:909][  0]LogD3D11RHI:      Driver Date: 3-4-2026
+[2026.07.05-00.42.17:909][  0]LogRHI: Texture pool is 4176 MB (70% of 5966 MB)
+[2026.07.05-00.42.17:909][  0]LogD3D11RHI: Creating D3DDevice using adapter:
+[2026.07.05-00.42.17:909][  0]LogD3D11RHI:     Description : NVIDIA GeForce GTX 1660
+[2026.07.05-00.42.17:909][  0]LogD3D11RHI:     VendorId    : 10de
+[2026.07.05-00.42.17:909][  0]LogD3D11RHI:     DeviceId    : 2184
+[2026.07.05-00.42.17:909][  0]LogD3D11RHI:     SubSysId    : 155119da
+[2026.07.05-00.42.17:909][  0]LogD3D11RHI:     Revision    : 00a1
+[2026.07.05-00.42.17:909][  0]LogD3D11RHI:     DedicatedVideoMemory : 6255804416 bytes
+[2026.07.05-00.42.17:909][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2026.07.05-00.42.17:909][  0]LogD3D11RHI:     SharedSystemMemory : 8559087616 bytes
+[2026.07.05-00.42.17:909][  0]LogD3D11RHI:     AdapterLuid : 0 38632
+[2026.07.05-00.42.18:102][  0]LogD3D11RHI: RHI has support for 64 bit atomics
+[2026.07.05-00.42.18:102][  0]LogD3D11RHI: Async texture creation enabled
+[2026.07.05-00.42.18:102][  0]LogD3D11RHI: Array index from any shader is supported
+[2026.07.05-00.42.18:118][  0]LogD3D11RHI: GPU Timing Frequency: 1000.000000 (Debug: 2 1)
+[2026.07.05-00.42.18:215][  0]LogRHI: GeForceNow SDK initialized: 1
+[2026.07.05-00.42.19:109][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AllDesktop'
+[2026.07.05-00.42.19:140][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+[2026.07.05-00.42.19:140][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+[2026.07.05-00.42.19:140][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+[2026.07.05-00.42.19:140][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+[2026.07.05-00.42.19:140][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+[2026.07.05-00.42.19:140][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+[2026.07.05-00.42.19:140][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+[2026.07.05-00.42.19:140][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+[2026.07.05-00.42.19:140][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+[2026.07.05-00.42.19:140][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+[2026.07.05-00.42.19:169][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+[2026.07.05-00.42.19:169][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+[2026.07.05-00.42.19:186][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Linux'
+[2026.07.05-00.42.19:196][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxNoEditor'
+[2026.07.05-00.42.19:203][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+[2026.07.05-00.42.19:210][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+[2026.07.05-00.42.19:227][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64NoEditor'
+[2026.07.05-00.42.19:235][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Client'
+[2026.07.05-00.42.19:242][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Server'
+[2026.07.05-00.42.19:280][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Lumin'
+[2026.07.05-00.42.19:280][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LuminClient'
+[2026.07.05-00.42.19:295][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacNoEditor'
+[2026.07.05-00.42.19:302][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Mac'
+[2026.07.05-00.42.19:309][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacClient'
+[2026.07.05-00.42.19:316][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacServer'
+[2026.07.05-00.42.19:332][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+[2026.07.05-00.42.19:332][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+[2026.07.05-00.42.19:348][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsNoEditor'
+[2026.07.05-00.42.19:356][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2026.07.05-00.42.19:364][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2026.07.05-00.42.19:371][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2026.07.05-00.42.19:371][  0]LogTargetPlatformManager: Display: Building Assets For Windows
+[2026.07.05-00.42.19:389][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2026.07.05-00.42.19:468][  0]LogTextureFormatOodle: Display: Oodle Texture 2.9.0 init RDO Off
+[2026.07.05-00.42.19:533][  0]LogRendererCore: Ray tracing is disabled. Reason: r.RayTracing=0.
+[2026.07.05-00.42.19:533][  0]LogShaderCompilers: Guid format shader working directory is -20 characters bigger than the processId version (../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Intermediate/Shaders/WorkingDirectory/7360/).
+[2026.07.05-00.42.19:533][  0]LogShaderCompilers: Cleaned the shader compiler working directory 'C:/Users/Administrator/AppData/Local/Temp/UnrealShaderWorkingDir/37E7ABC44A3577D4D5AE848070226E88/'.
+[2026.07.05-00.42.19:534][  0]LogXGEController: Cannot use XGE Controller as Incredibuild is not installed on this machine.
+[2026.07.05-00.42.19:534][  0]LogShaderCompilers: Cannot use XGE Shader Compiler as Incredibuild is not installed on this machine.
+[2026.07.05-00.42.19:534][  0]LogShaderCompilers: Display: Using Local Shader Compiler.
+[2026.07.05-00.42.20:626][  0]LogDerivedDataCache: Display: Max Cache Size: 512 MB
+[2026.07.05-00.42.20:949][  0]LogDerivedDataCache: Loaded boot cache 0.32s 94MB C:/Users/Administrator/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc.
+[2026.07.05-00.42.20:949][  0]LogDerivedDataCache: Display: Loaded Boot cache: C:/Users/Administrator/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc
+[2026.07.05-00.42.20:949][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  Pak pak cache file ../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2026.07.05-00.42.20:949][  0]LogDerivedDataCache: Unable to find inner node Pak for hierarchical cache Hierarchy.
+[2026.07.05-00.42.20:949][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  CompressedPak pak cache file ../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.07.05-00.42.20:949][  0]LogDerivedDataCache: Unable to find inner node CompressedPak for hierarchical cache Hierarchy.
+[2026.07.05-00.42.20:977][  0]LogDerivedDataCache: Display: Pak cache opened for reading ../../../Engine/DerivedDataCache/Compressed.ddp.
+[2026.07.05-00.42.20:977][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  EnterprisePak pak cache file ../../../Enterprise/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.07.05-00.42.20:977][  0]LogDerivedDataCache: Unable to find inner node EnterprisePak for hierarchical cache Hierarchy.
+[2026.07.05-00.42.20:999][  0]LogDerivedDataCache: Speed tests for C:/Users/Administrator/AppData/Local/UnrealEngine/Common/DerivedDataCache took 0.02 seconds
+[2026.07.05-00.42.20:999][  0]LogDerivedDataCache: Display: Performance to C:/Users/Administrator/AppData/Local/UnrealEngine/Common/DerivedDataCache: Latency=0.20ms. RandomReadSpeed=132.68MBs, RandomWriteSpeed=76.09MBs. Assigned SpeedClass 'Local'
+[2026.07.05-00.42.20:999][  0]LogDerivedDataCache: Using Local data cache path C:/Users/Administrator/AppData/Local/UnrealEngine/Common/DerivedDataCache: Writable
+[2026.07.05-00.42.21:000][  0]LogDerivedDataCache: Shared data cache path not found in *engine.ini, will not use an Shared cache.
+[2026.07.05-00.42.21:000][  0]LogDerivedDataCache: Unable to find inner node Shared for hierarchical cache Hierarchy.
+[2026.07.05-00.42.21:067][  0]LogSlate: Using FreeType 2.10.0
+[2026.07.05-00.42.21:069][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2026.07.05-00.42.21:122][  0]LogAssetRegistry: FAssetRegistry took 0.0033 seconds to start up
+[2026.07.05-00.42.21:436][  0]LogInit: Selected Device Profile: [Windows]
+[2026.07.05-00.42.21:437][  0]LogInit: Active device profile: [00000157DDE76D00][00000157DBD51740 49] Windows
+[2026.07.05-00.42.21:437][  0]LogInit: Profiles: [00000157DDE76D00][00000157DBD51740 49] Windows, [00000157DDE21D00][00000157DBD598C0 49] WindowsNoEditor, [00000157DDE77C00][00000157DBD5DA40 49] WindowsServer, [00000157DDE22A00][00000157DC77DBC0 49] WindowsClient, [00000157DDE75800][00000157DC7801C0 49] IOS, [00000157DDE21300][00000157DC784340 49] iPadAir, [00000157DDE76500][00000157DC7884C0 49] iPadAir2, [00000157DDDB9300][00000157DC790780 49] IPadPro, [00000157DDDB9400][00000157DC78C7C0 49] iPadAir3, [00000157DDE23A00][00000157DC794940 49] iPadAir4, [00000157DDDBA100][00000157DBD54A80 49] iPadMini2, [00000157DDE22F00][00000157DC798BC0 49] iPadMini3, [00000157DDDBAC00][00000157DC79CD00 49] iPadMini4, [00000157DDE21E00][00000157DC7A4E80 49] iPadMini5, [00000157DDDDCC00][00000157DC7AD140 49] iPhone6, [00000157DDDDCD00][00000157DC7A9180 49] iPodTouch6, [00000157DDE75B00][00000157DECC7440 49] iPhone7, [00000157DDE75A00][00000157DECC3480 49] iPodTouch7, [00000157DDDB9100][00000157DECCB600 49] iPhone5S, [00000157DDDB8800][00000157DECCF780 49] iPhone6Plus, [00000157DDDDFE00][00000157DECD3900 49] iPhone6S, [00000157DDDB8D00][00000157DECD7A80 49] iPhone6SPlus, [00000157DDDDF700][00000157DECDBC00 49] iPhone7Plus, [00000157DDDBAE00][00000157DECDE200 49] iPhoneSE, [00000157DDDDE200][00000157DECE2380 49] iPhone8, [00000157DDDB9B00][00000157DECE6500 49] iPhone8Plus, [00000157DDDDE900][00000157DECEA680 49] iPhoneX, [00000157DDDBA500][00000157DECEE800 49] iPhoneXS, [00000157DDDDCF00][00000157DECF2980 49] iPhoneXSMax, [00000157DDE77500][00000157DECF6B00 49] iPhoneXR, [00000157DDDDFF00][00000157DC7A0C40 49] iPhone11, [00000157DDE76200][00000157DECFAD80 49] iPhone11Pro, [00000157DDDDF400][00000157DECFEEC0 49] iPhone11ProMax, [00000157DDE74100][00000157DED07040 49] iPhoneSE2, [00000157DDDDEE00][00000157DED0B1C0 49] iPhone12Mini, [00000157DDE77B00][00000157DED0F340 49] iPhone12, [00000157DDDDF000][00000157DED134C0 49] iPhone12Pro, [00000157DDE74900][00000157DED17640 49] iPhone12ProMax, [00000157DDDDC800][00000157DED1B7C0 49] iPadPro105, [00000157DDE74500][00000157DED1F940 49] iPadPro129, [00000157DDDDC700][00000157DED23AC0 49] iPadPro97, [00000157DDE77F00][00000157DED260C0 49] iPadPro2_129, [00000157DDDDD800][00000157DED2A240 49] iPad5, [00000157DDE77600][00000157DED2E3C0 49] iPad6, [00000157DDDDD000][00000157DED32540 49] iPad7, [00000157DDE75F00][00000157DED366C0 49] iPad8, [00000157DDDDF900][00000157DED3A840 49] iPadPro11, [00000157DDE74E00][00000157DED3E9C0 49] iPadPro2_11, [00000157DDDDF500][00000157DED42B40 49] iPadPro3_129, [00000157DDE77400][00000157DED46CC0 49] iPadPro4_129, [00000157DDDDC500][00000157DED02E00 49] AppleTV, [00000157DDE76900][00000157DED4AF40 49] AppleTV4K, [00000157DDDDD700][00000157DED4F080 49] TVOS, [00000157DDE75700][00000157DED531C0 49] Mac, [00000157DDDDC300][00000157DED5B340 49] MacClient, [00000157DDE77100][00000157DED5F4C0 49] MacNoEditor, [00000157DDDDFB00][00000157DED63640 49] MacServer, [00000157DDE76B00][00000157DED677C0 49] Linux, [00000157DDDDD500][00000157DED6B940 49] LinuxAArch64, [00000157DDE74A00][00000157DED6FAC0 49] LinuxNoEditor, [00000157DDDDCA00][00000157DED720C0 49] LinuxAArch64NoEditor, [00000157DDE75500][00000157DED76240 49] LinuxClient, [00000157DDDDEF00][00000157DED7A3C0 49] LinuxAArch64Client, [00000157DDE74300][00000157DED7E540 49] LinuxServer, [00000157DDDDE600][00000157DED826C0 49] LinuxAArch64Server, [00000157DDE77700][00000157DED86840 49] Android, [00000157DDDDCB00][00000157DED8A9C0 49] Android_Low, [00000157DDE74B00][00000157DED8EB40 49] Android_Mid, [00000157DDDDE500][00000157DED92CC0 49] Android_High, [00000157DDE76000][00000157DED96E40 49] Android_Default, [00000157DDDDD900][00000157DED56F80 49] Android_Adreno4xx, [00000157DDE74400][00000157DED9B0C0 49] Android_Adreno5xx_Low, [00000157DDDDED00][00000157D0359200 49] Android_Adreno5xx, [00000157DDDB8C00][00000157D035D340 49] Android_Adreno6xx, [00000157DDE20300][00000157D03654C0 49] Android_Adreno6xx_Vulkan, [00000157DDDB9800][00000157D0369640 49] Android_Mali_T6xx, [00000157DDE22500][00000157D036D7C0 49] Android_Mali_T7xx, [00000157DDDBB700][00000157D0371940 49] Android_Mali_T8xx, [00000157DDE20600][00000157D0375AC0 49] Android_Mali_G71, [00000157DDDBB200][00000157D03780C0 49] Android_Mali_G72, [00000157DDE22800][00000157D037C240 49] Android_Mali_G72_Vulkan, [00000157DDDBA900][00000157D03803C0 49] Android_Mali_G76, [00000157DDE23B00][00000157D0384540 49] Android_Mali_G76_Vulkan, [00000157DDDBA000][00000157D03886C0 49] Android_Mali_G77, [00000157DDE23100][00000157D038C840 49] Android_Mali_G77_Vulkan, [00000157DDDB9E00][00000157D03909C0 49] Android_Mali_G78, [00000157DDE22900][00000157D0394B40 49] Android_Mali_G78_Vulkan, [00000157DDDB8F00][00000157D0398CC0 49] Android_Mali_G710, [00000157DDE22E00][00000157D039CE40 49] Android_Mali_G710_Vulkan, [00000157DDDBB100][00000157D03A0FC0 49] Android_Vulkan_SM5, [00000157DDE21800][00000157D03A5140 49] Android_PowerVR_G6xxx, [00000157DDDB9A00][00000157D0361280 49] Android_PowerVR_GT7xxx, [00000157DDE20900][00000157D03A93C0 49] Android_PowerVR_GE8xxx, [00000157DDDB9F00][00000157D03AD500 49] Android_PowerVR_GM9xxx, [00000157DDE21600][00000157D03B5680 49] Android_PowerVR_GM9xxx_Vulkan, [00000157DDDB9D00][00000157DFEC9800 49] Android_TegraK1, [00000157DDE20C00][00000157DFECD980 49] Android_Unknown_Vulkan, [00000157DDDB9000][00000157DFED1B00 49] Lumin, [00000157DDE23700][00000157DFED4100 49] Lumin_Desktop, [00000157DDDBB900][00000157DFED8280 49] HoloLens, 
+[2026.07.05-00.42.21:690][  0]LogMeshReduction: Using QuadricMeshReduction for automatic static mesh reduction
+[2026.07.05-00.42.21:690][  0]LogMeshReduction: Using SimplygonMeshReduction for automatic skeletal mesh reduction
+[2026.07.05-00.42.21:690][  0]LogMeshReduction: Using ProxyLODMeshReduction for automatic mesh merging
+[2026.07.05-00.42.21:690][  0]LogMeshReduction: No distributed automatic mesh merging module available
+[2026.07.05-00.42.21:690][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2026.07.05-00.42.21:719][  0]LogNetVersion: model 1.0.0, NetCL: 17155196, EngineNetVer: 17, GameNetVer: 0 (Checksum: 3530826561)
+[2026.07.05-00.42.22:691][  0]LogTexture: Default maximum texture size for cubemaps generated from long-lat sources has been changed from 512 to unlimited. In order to preserve old behaiour for '/Engine/MapTemplates/Sky/DaylightAmbientCubemap.DaylightAmbientCubemap', its maximum texture size has been explicitly set to 512.
+[2026.07.05-00.42.22:802][  0]LogHMD: PokeAHoleMaterial loaded successfully
+[2026.07.05-00.42.22:809][  0]LogUObjectArray: 17178 objects as part of root set at end of initial load.
+[2026.07.05-00.42.22:810][  0]LogUObjectAllocator: 4302048 out of 0 bytes used by permanent object pool.
+[2026.07.05-00.42.22:810][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2026.07.05-00.42.23:437][  0]LogNiagaraDebuggerClient: Niagara Debugger Client Initialized | Session: 7E632A994CDB11444BC83789CC35D2CF | Instance: 27686C4845DBBC3187160A997D784B78 (备用机-7360).
+[2026.07.05-00.42.23:506][  0]LogPython: Using Python 3.7.7
+[2026.07.05-00.42.24:381][  0]LogUdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2026.07.05-00.42.24:391][  0]LogTcpMessaging: Initializing TcpMessaging bridge
+[2026.07.05-00.42.24:720][  0]SourceControl: 源码管理已禁用
+[2026.07.05-00.42.24:720][  0]SourceControl: 源码管理已禁用
+[2026.07.05-00.42.24:728][  0]SourceControl: 源码管理已禁用
+[2026.07.05-00.42.24:735][  0]SourceControl: 源码管理已禁用
+[2026.07.05-00.42.24:755][  0]SourceControl: 源码管理已禁用
+[2026.07.05-00.42.24:768][  0]LogUProjectInfo: Found projects:
+[2026.07.05-00.42.24:776][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.07.05-00.42.24:777][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.07.05-00.42.24:777][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.07.05-00.42.25:196][  0]LogOpenImageDenoise: OIDN starting up
+[2026.07.05-00.42.25:291][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2026.07.05-00.42.25:332][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.07.05-00.42.25:332][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.07.05-00.42.25:545][  0]LogCollectionManager: Loaded 0 collections in 0.000815 seconds
+[2026.07.05-00.42.25:595][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Collections/' took 0.00s
+[2026.07.05-00.42.25:595][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/Developers/Administrator/Collections/' took 0.00s
+[2026.07.05-00.42.25:595][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/Collections/' took 0.00s
+[2026.07.05-00.42.25:595][  0]LogOcInput: OculusInput pre-init called
+[2026.07.05-00.42.25:952][  0]LogEngine: Initializing Engine...
+[2026.07.05-00.42.25:957][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2026.07.05-00.42.25:958][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2026.07.05-00.42.25:958][  0]LogMagicLeap: Warning: VR disabled because ZI is not enabled.  To enable, in the editor, Edit -> Project Settings -> Plugins -> Magic Leap Plugin -> Enable Zero Iteration
+[2026.07.05-00.42.25:959][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2026.07.05-00.42.26:138][  0]LogInit: Initializing FReadOnlyCVARCache
+[2026.07.05-00.42.26:155][  0]LogAIModule: Creating AISystem for world Untitled
+[2026.07.05-00.42.26:160][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2026.07.05-00.42.26:167][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2026.07.05-00.42.26:168][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2026.07.05-00.42.26:168][  0]LogAudio: Display: Audio Device Manager Initialized
+[2026.07.05-00.42.26:168][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2026.07.05-00.42.26:168][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.07.05-00.42.26:168][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.07.05-00.42.26:168][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.07.05-00.42.26:168][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.07.05-00.42.26:168][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.07.05-00.42.26:168][  0]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.07.05-00.42.26:168][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.07.05-00.42.26:169][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.07.05-00.42.26:169][  0]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.07.05-00.42.26:169][  0]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.07.05-00.42.26:169][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.07.05-00.42.26:169][  0]LogAudioMixer: Display: Initializing audio mixer.
+[2026.07.05-00.42.26:201][  0]LogAudioMixer: Display: 0: FrontLeft
+[2026.07.05-00.42.26:201][  0]LogAudioMixer: Display: 1: FrontRight
+[2026.07.05-00.42.26:234][  0]LogAudioMixer: Display: Using Audio Device 2270W (NVIDIA High Definition Audio)
+[2026.07.05-00.42.26:237][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.07.05-00.42.26:242][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.07.05-00.42.26:242][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.07.05-00.42.26:244][  0]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2026.07.05-00.42.26:244][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2026.07.05-00.42.26:244][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2026.07.05-00.42.26:245][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2026.07.05-00.42.26:245][  0]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2026.07.05-00.42.26:245][  0]LogInit: FAudioDevice initialized.
+[2026.07.05-00.42.26:246][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2026.07.05-00.42.26:246][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2026.07.05-00.42.26:528][  0]LogDerivedDataCache: Saved boot cache 0.28s 94MB C:/Users/Administrator/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc.
+[2026.07.05-00.42.26:537][  0]LogInit: Texture streaming: Enabled
+[2026.07.05-00.42.26:574][  0]LogAnalytics: Display: [UEEditor.Rocket.Release] APIServer = https://datarouter.ol.epicgames.com/. AppVersion = 4.27.2-18319896+++UE4+Release-4.27
+[2026.07.05-00.42.26:581][  0]LogEngineSessionManager: EngineSessionManager initialized
+[2026.07.05-00.42.26:581][  0]LogEditorSessionSummary: Verbose: Initializing EditorSessionSummaryWriter for editor session tracking
+[2026.07.05-00.42.26:587][  0]LogEditorSessionSummary: EditorSessionSummaryWriter initialized
+[2026.07.05-00.42.26:618][  0]LogInit: Transaction tracking system initialized
+[2026.07.05-00.42.26:667][  0]BlueprintLog: New page: 编辑器加载
+[2026.07.05-00.42.26:795][  0]LocalizationService: 本地化服务已禁用
+[2026.07.05-00.42.26:856][  0]TimingProfiler: Initialize
+[2026.07.05-00.42.26:857][  0]TimingProfiler: OnSessionChanged
+[2026.07.05-00.42.26:857][  0]LoadingProfiler: Initialize
+[2026.07.05-00.42.26:857][  0]LoadingProfiler: OnSessionChanged
+[2026.07.05-00.42.26:857][  0]NetworkingProfiler: Initialize
+[2026.07.05-00.42.26:857][  0]NetworkingProfiler: OnSessionChanged
+[2026.07.05-00.42.26:857][  0]MemoryProfiler: Initialize
+[2026.07.05-00.42.26:857][  0]MemoryProfiler: OnSessionChanged
+[2026.07.05-00.42.26:999][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.07.05-00.42.26:999][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.07.05-00.42.27:000][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.07.05-00.42.27:150][  0]LogCook: Display: CookSettings for Memory: MemoryMaxUsedVirtual 0MiB, MemoryMaxUsedPhysical 16384MiB, MemoryMinFreeVirtual 0MiB, MemoryMinFreePhysical 1024MiB
+[2026.07.05-00.42.27:150][  0]LogCook: Display: Mobile HDR setting 1
+[2026.07.05-00.42.27:508][  0]LogFileCache: Scanning file cache for directory 'C:/Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/' took 0.00s
+[2026.07.05-00.42.27:807][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2026.07.05-00.42.27:814][  0]SourceControl: 源码管理已禁用
+[2026.07.05-00.42.27:814][  0]LogUnrealEdMisc: Loading editor; pre map load, took 14.633
+[2026.07.05-00.42.27:814][  0]Cmd: MAP LOAD FILE="../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Map/model.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2026.07.05-00.42.27:815][  0]LightingResults: New page: 光照构建
+[2026.07.05-00.42.27:818][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2026.07.05-00.42.27:818][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.07.05-00.42.27:818][  0]MapCheck: New page: 地图检测
+[2026.07.05-00.42.27:818][  0]LightingResults: New page: 光照构建
+[2026.07.05-00.42.27:822][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.07.05-00.42.27:826][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.94ms
+[2026.07.05-00.42.27:939][  0]LogLinker: Warning: [AssetLog] C:\Users\Administrator\Downloads\xyg-ysm1\YSMXYGZ-Vol2-main\Content\CityColor\Mesh\SM_Cloth006.uasset: 未能加载“{FileName}”：无法找到文件。
+[2026.07.05-00.42.27:941][  0]LogLinker: Warning: [AssetLog] C:\Users\Administrator\Downloads\xyg-ysm1\YSMXYGZ-Vol2-main\Content\CityColor\Mesh\SM_Cloth006.uasset: 未能加载“{FileName}”：无法找到文件。
+[2026.07.05-00.42.27:946][  0]LogLinker: Warning: [AssetLog] C:\Users\Administrator\Downloads\xyg-ysm1\YSMXYGZ-Vol2-main\Content\CityColor\Mesh\SM_Cloth006.uasset: 未能加载“{FileName}”：无法找到文件。
+[2026.07.05-00.42.27:948][  0]LogLinker: Warning: [AssetLog] C:\Users\Administrator\Downloads\xyg-ysm1\YSMXYGZ-Vol2-main\Content\CityColor\Mesh\SM_Cloth008.uasset: 未能加载“{FileName}”：无法找到文件。
+[2026.07.05-00.42.27:949][  0]LogLinker: Warning: [AssetLog] C:\Users\Administrator\Downloads\xyg-ysm1\YSMXYGZ-Vol2-main\Content\CityColor\Mesh\SM_Cloth008.uasset: 未能加载“{FileName}”：无法找到文件。
+[2026.07.05-00.42.27:950][  0]LogLinker: Warning: [AssetLog] C:\Users\Administrator\Downloads\xyg-ysm1\YSMXYGZ-Vol2-main\Content\CityColor\Mesh\SM_Cloth008.uasset: 未能加载“{FileName}”：无法找到文件。
+[2026.07.05-00.42.28:040][  0]LogTexture: Display: 正在编译纹理：T_Wash_15（BGRA8、923X1218）
+[2026.07.05-00.42.28:040][  0]LogLinker: Warning: [AssetLog] C:\Users\Administrator\Downloads\xyg-ysm1\YSMXYGZ-Vol2-main\Content\CityColor\Mesh\SM_Cloth008.uasset: 未能加载“{FileName}”：无法找到文件。
+[2026.07.05-00.42.28:040][  0]LoadErrors: 加载失败 /Game/新建文件夹/fabric.fabric 引用者 FbxStaticMeshImportData_0
+[2026.07.05-00.42.28:045][  0]LogTexture: Display: 正在编译纹理：T_Wash_02（BGRA8、528X530）
+[2026.07.05-00.42.28:045][  0]LogTexture: Display: 正在编译纹理：T_Wash_01（BGRA8、489X486）
+[2026.07.05-00.42.28:045][  0]LogLinker: Warning: [AssetLog] C:\Users\Administrator\Downloads\xyg-ysm1\YSMXYGZ-Vol2-main\Content\CityColor\Mesh\SM_Cloth006.uasset: 未能加载“{FileName}”：无法找到文件。
+[2026.07.05-00.42.28:046][  0]LoadErrors: 加载失败 /Game/新建文件夹1/cloth.cloth 引用者 FbxStaticMeshImportData_0
+[2026.07.05-00.42.28:271][  0]LogTexture: Display: 正在编译纹理：T_as20210827aa15（BGRA8、345X372）
+[2026.07.05-00.42.28:272][  0]LogTexture: Display: 正在编译纹理：T_Deco_06（BGRA8、478X575）
+[2026.07.05-00.42.28:272][  0]LogTexture: Display: 正在编译纹理：T_Deco_05（BGRA8、276X642）
+[2026.07.05-00.42.28:272][  0]LogTexture: Display: 正在编译纹理：T_Deco_04（BGRA8、326X326）
+[2026.07.05-00.42.28:272][  0]LogTexture: Display: 正在编译纹理：T_decoLaun（BGRA8、3142X740）
+[2026.07.05-00.42.28:272][  0]LogTexture: Display: 正在编译纹理：T_Deco_08（OODLE_AutoDXT、2048X2048）
+[2026.07.05-00.42.28:272][  0]LogTexture: Display: 正在编译纹理：T_Deco_03（OODLE_AutoDXT、1024X1024）
+[2026.07.05-00.42.28:272][  0]LogStaticMesh: 正在构建静态网格体SM_Water001……
+[2026.07.05-00.42.28:878][  0]LogTexture: Display: 正在编译纹理：T_Deco_01（OODLE_AutoDXT、2048X2048）
+[2026.07.05-00.42.28:878][  0]LogTextureFormatOodle: Display: non-RDO encode 1024 x 1024 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-00.42.28:878][  0]LogTexture: Display: 正在编译纹理：T_Deco_02（OODLE_AutoDXT、2048X2048）
+[2026.07.05-00.42.28:878][  0]LogTexture: Display: 正在编译纹理：T_Towel_N（OODLE_BC5、1024X1024）
+[2026.07.05-00.42.28:878][  0]LogTexture: Display: 正在编译纹理：T_Towel（OODLE_AutoDXT、1024X1024）
+[2026.07.05-00.42.28:878][  0]LogTextureFormatOodle: Display: non-RDO encode 1024 x 1024 x 1 to format OODLE_BC5 (Oodle OodleTex_BC5U) lambda=0 effort=20 
+[2026.07.05-00.42.28:878][  0]LogTextureFormatOodle: Display: non-RDO encode 1024 x 1024 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-00.42.28:878][  0]LogTextureFormatOodle: Display: non-RDO encode 2048 x 2048 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-00.42.29:983][  0]LogTextureFormatOodle: Display: non-RDO encode 2048 x 2048 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-00.42.29:983][  0]LogTextureFormatOodle: Display: non-RDO encode 2048 x 2048 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-00.42.29:983][  0]LogTextureFormatOodle: Display: non-RDO encode 1024 x 1024 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-00.42.29:983][  0]LogTextureFormatOodle: Display: non-RDO encode 1024 x 1024 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-00.42.29:983][  0]LogTextureFormatOodle: Display: non-RDO encode 1024 x 1024 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-00.42.29:983][  0]LogTexture: Display: 正在编译纹理：T_Wood_01（OODLE_AutoDXT、800X1600）
+[2026.07.05-00.42.29:983][  0]LogTextureFormatOodle: Display: non-RDO encode 800 x 1600 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：HQ_Lightmap0_6（BGRA8、128X128）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：T_Door_03（OODLE_AutoDXT、288X364）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：HQ_Lightmap1_2（BGRA8、1024X1024）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：HQ_Lightmap1_3（BGRA8、1024X1024）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：HQ_Lightmap1_5（BGRA8、1024X1024）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：T_BathWare_09（BGRA8、2331X1583）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：HQ_Lightmap1_4（BGRA8、1024X1024）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：LQ_Lightmap_0_6（BGRA8、128X128）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：HQ_Lightmap1_1（BGRA8、2048X2048）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：T_BathWare_08（BGRA8、2331X1583）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：LQ_Lightmap_1_2（BGRA8、1024X1024）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：LQ_Lightmap_1_3（BGRA8、1024X1024）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：T_BathWare_10（BGRA8、2331X1583）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：LQ_Lightmap_1_1（BGRA8、2048X2048）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：LQ_Lightmap_1_4（BGRA8、1024X1024）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：LQ_Lightmap_1_5（BGRA8、1024X1024）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：NewReflectionComponentTextureD81F9BB042E1DE8F76AE74A3F221257E（BGRA8、128X128）
+[2026.07.05-00.42.31:373][  0]LogTexture: Display: 正在编译纹理：ShadowMapTexture2D_2（BGRA8、1024X1024）
+[2026.07.05-00.42.32:458][  0]LogStaticMesh: Built static mesh [4.19s] /Game/CityColor/Mesh/SM_Water001.SM_Water001
+[2026.07.05-00.42.32:541][  0]LogStaticMesh: 正在构建静态网格体SM_WashingMaching_Tall……
+[2026.07.05-00.42.34:167][  0]LogStaticMesh: Built static mesh [1.63s] /Game/CityColor/Mesh/SM_WashingMaching_Tall.SM_WashingMaching_Tall
+[2026.07.05-00.42.34:219][  0]LogStaticMesh: 正在构建静态网格体SM_WashingMachine002……
+[2026.07.05-00.42.37:921][  0]LogStaticMesh: Built static mesh [3.70s] /Game/CityColor/Mesh/SM_WashingMachine002.SM_WashingMachine002
+[2026.07.05-00.42.38:032][  0]LogStaticMesh: 正在构建静态网格体SM_WashingMachine001……
+[2026.07.05-00.42.41:733][  0]LogStaticMesh: Built static mesh [3.70s] /Game/CityColor/Mesh/SM_WashingMachine001.SM_WashingMachine001
+[2026.07.05-00.42.41:835][  0]LogStaticMesh: 正在构建静态网格体SM_Tap002……
+[2026.07.05-00.42.43:639][  0]LogStaticMesh: Built static mesh [1.80s] /Game/CityColor/Mesh/SM_Tap002.SM_Tap002
+[2026.07.05-00.42.43:668][  0]LogStaticMesh: 正在构建静态网格体SM_Tap001……
+[2026.07.05-00.42.44:148][  0]LogStaticMesh: Built static mesh [0.48s] /Game/CityColor/Mesh/SM_Tap001.SM_Tap001
+[2026.07.05-00.42.44:160][  0]LogStaticMesh: 正在构建静态网格体SM_Ring001……
+[2026.07.05-00.42.44:359][  0]LogStaticMesh: Built static mesh [0.20s] /Game/CityColor/Mesh/SM_Ring001.SM_Ring001
+[2026.07.05-00.42.44:373][  0]LogStaticMesh: 正在构建静态网格体SM_Plant001……
+[2026.07.05-00.43.15:445][  0]LogStaticMesh: Built static mesh [31.07s] /Game/CityColor/Mesh/SM_Plant001.SM_Plant001
+[2026.07.05-00.43.16:466][  0]LogStaticMesh: 正在构建静态网格体SM_Hydrovalve002……
+[2026.07.05-00.43.16:653][  0]LogStaticMesh: Built static mesh [0.19s] /Game/CityColor/Mesh/SM_Hydrovalve002.SM_Hydrovalve002
+[2026.07.05-00.43.16:736][  0]LogStaticMesh: 正在构建静态网格体SM_Decoqianyi1_09……
+[2026.07.05-00.43.16:810][  0]LogStaticMesh: Built static mesh [0.07s] /Game/CityColor/Mesh/SM_Decoqianyi1_09.SM_Decoqianyi1_09
+[2026.07.05-00.43.16:813][  0]LogStaticMesh: 正在构建静态网格体SM_Decoqianyi1_13……
+[2026.07.05-00.43.16:839][  0]LogStaticMesh: Built static mesh [0.03s] /Game/CityColor/Mesh/SM_Decoqianyi1_13.SM_Decoqianyi1_13
+[2026.07.05-00.43.16:842][  0]LogStaticMesh: 正在构建静态网格体SM_Deco014……
+[2026.07.05-00.43.17:282][  0]LogStaticMesh: Built static mesh [0.44s] /Game/CityColor/Mesh/SM_Deco014.SM_Deco014
+[2026.07.05-00.43.17:298][  0]LogStaticMesh: 正在构建静态网格体SM_Deco013……
+[2026.07.05-00.43.17:755][  0]LogStaticMesh: Built static mesh [0.46s] /Game/CityColor/Mesh/SM_Deco013.SM_Deco013
+[2026.07.05-00.43.17:767][  0]LogStaticMesh: 正在构建静态网格体SM_Deco012……
+[2026.07.05-00.43.18:146][  0]LogStaticMesh: Built static mesh [0.38s] /Game/CityColor/Mesh/SM_Deco012.SM_Deco012
+[2026.07.05-00.43.18:161][  0]LogStaticMesh: 正在构建静态网格体SM_Deco011……
+[2026.07.05-00.43.18:519][  0]LogStaticMesh: Built static mesh [0.36s] /Game/CityColor/Mesh/SM_Deco011.SM_Deco011
+[2026.07.05-00.43.18:533][  0]LogStaticMesh: 正在构建静态网格体SM_Deco010……
+[2026.07.05-00.43.18:804][  0]LogStaticMesh: Built static mesh [0.27s] /Game/CityColor/Mesh/SM_Deco010.SM_Deco010
+[2026.07.05-00.43.18:827][  0]LogStaticMesh: 正在构建静态网格体SM_Deco008……
+[2026.07.05-00.43.20:137][  0]LogStaticMesh: Built static mesh [1.31s] /Game/CityColor/Mesh/SM_Deco008.SM_Deco008
+[2026.07.05-00.43.20:162][  0]LogStaticMesh: 正在构建静态网格体SM_Deco007……
+[2026.07.05-00.43.20:729][  0]LogStaticMesh: Built static mesh [0.57s] /Game/CityColor/Mesh/SM_Deco007.SM_Deco007
+[2026.07.05-00.43.20:741][  0]LogStaticMesh: 正在构建静态网格体SM_Deco006……
+[2026.07.05-00.43.20:879][  0]LogStaticMesh: Built static mesh [0.14s] /Game/CityColor/Mesh/SM_Deco006.SM_Deco006
+[2026.07.05-00.43.20:889][  0]LogStaticMesh: 正在构建静态网格体SM_Deco004……
+[2026.07.05-00.43.21:649][  0]LogStaticMesh: Built static mesh [0.76s] /Game/CityColor/Mesh/SM_Deco004.SM_Deco004
+[2026.07.05-00.43.21:674][  0]LogStaticMesh: 正在构建静态网格体SM_Deco003……
+[2026.07.05-00.43.22:446][  0]LogStaticMesh: Built static mesh [0.77s] /Game/CityColor/Mesh/SM_Deco003.SM_Deco003
+[2026.07.05-00.43.22:501][  0]LogMaterial: Display: Missing cached shadermap for MI_Deco_03 in PCD3D_SM5, Default, SM5 (DDC key hash: 5F752959E837686090145AAD8977BEAF84F6C84A), compiling. 
+[2026.07.05-00.43.22:637][  0]LogShaderCompilers: Display: Submitted 46 shader compile jobs with 'Low' priority
+[2026.07.05-00.43.22:638][  0]LogStaticMesh: 正在构建静态网格体SM_Deco002……
+[2026.07.05-00.43.23:280][  0]LogShaderCompilers: Display: Worker (1/5): shaders left to compile 46
+[2026.07.05-00.43.23:280][  0]LogShaderCompilers: Display: Worker (2/5): shaders left to compile 36
+[2026.07.05-00.43.23:280][  0]LogShaderCompilers: Display: Worker (3/5): shaders left to compile 26
+[2026.07.05-00.43.23:280][  0]LogShaderCompilers: Display: Worker (4/5): shaders left to compile 16
+[2026.07.05-00.43.23:280][  0]LogShaderCompilers: Display: Worker (5/5): shaders left to compile 6
+[2026.07.05-00.43.23:280][  0]LogShaderCompilers: Display: Started 46 'Local' shader compile jobs with 'Low' priority
+[2026.07.05-00.43.23:280][  0]LogStaticMesh: Built static mesh [0.64s] /Game/CityColor/Mesh/SM_Deco002.SM_Deco002
+[2026.07.05-00.43.23:298][  0]LogStaticMesh: 正在构建静态网格体SM_Deco001……
+[2026.07.05-00.43.24:239][  0]LogStaticMesh: Built static mesh [0.94s] /Game/CityColor/Mesh/SM_Deco001.SM_Deco001
+[2026.07.05-00.43.24:252][  0]LogStaticMesh: 正在构建静态网格体SM_Cup001……
+[2026.07.05-00.43.24:424][  0]LogStaticMesh: Built static mesh [0.17s] /Game/CityColor/Mesh/SM_Cup001.SM_Cup001
+[2026.07.05-00.43.24:430][  0]LogStaticMesh: 正在构建静态网格体SM_Cloth008……
+[2026.07.05-00.43.48:023][  0]LogStaticMesh: Built static mesh [23.59s] /Game/CityColor/Mesh/SM_Cloth008.SM_Cloth008
+[2026.07.05-00.43.48:377][  0]LogStaticMesh: 正在构建静态网格体SM_Cloth007……
+[2026.07.05-00.43.48:463][  0]LogStaticMesh: Built static mesh [0.09s] /Game/CityColor/Mesh/SM_Cloth007.SM_Cloth007
+[2026.07.05-00.43.48:476][  0]LogStaticMesh: 正在构建静态网格体SM_Cloth006……
+[2026.07.05-00.44.17:147][  0]LogStaticMesh: Built static mesh [28.67s] /Game/CityColor/Mesh/SM_Cloth006.SM_Cloth006
+[2026.07.05-00.44.17:813][  0]LogStaticMesh: 正在构建静态网格体SM_Cloth003……
+[2026.07.05-00.44.18:747][  0]LogStaticMesh: Built static mesh [0.93s] /Game/CityColor/Mesh/SM_Cloth003.SM_Cloth003
+[2026.07.05-00.44.18:781][  0]LogStaticMesh: 正在构建静态网格体SM_Cloth002……
+[2026.07.05-00.44.19:549][  0]LogStaticMesh: Built static mesh [0.77s] /Game/CityColor/Mesh/SM_Cloth002.SM_Cloth002
+[2026.07.05-00.44.19:583][  0]LogStaticMesh: 正在构建静态网格体SM_Cloth005……
+[2026.07.05-00.44.20:283][  0]LogStaticMesh: Built static mesh [0.70s] /Game/CityColor/Mesh/SM_Cloth005.SM_Cloth005
+[2026.07.05-00.44.20:309][  0]LogStaticMesh: 正在构建静态网格体SM_Cloth004……
+[2026.07.05-00.44.21:075][  0]LogStaticMesh: Built static mesh [0.77s] /Game/CityColor/Mesh/SM_Cloth004.SM_Cloth004
+[2026.07.05-00.44.21:110][  0]LogStaticMesh: 正在构建静态网格体SM_Cloth001……
+[2026.07.05-00.44.21:951][  0]LogStaticMesh: Built static mesh [0.84s] /Game/CityColor/Mesh/SM_Cloth001.SM_Cloth001
+[2026.07.05-00.44.21:986][  0]LogStaticMesh: 正在构建静态网格体SM_CabinetWall001……
+[2026.07.05-00.44.21:990][  0]LogStaticMesh: Built static mesh [0.01s] /Game/CityColor/Mesh/SM_CabinetWall001.SM_CabinetWall001
+[2026.07.05-00.44.21:991][  0]LogStaticMesh: 正在构建静态网格体SM_Cabinet002……
+[2026.07.05-00.44.24:891][  0]LogStaticMesh: Built static mesh [2.90s] /Game/CityColor/Mesh/SM_Cabinet002.SM_Cabinet002
+[2026.07.05-00.44.24:908][  0]LogStaticMesh: 正在构建静态网格体SM_Cabinet001……
+[2026.07.05-00.44.26:917][  0]LogStaticMesh: Built static mesh [2.01s] /Game/CityColor/Mesh/SM_Cabinet001.SM_Cabinet001
+[2026.07.05-00.44.27:108][  0]LogStaticMesh: 正在构建静态网格体SM_BathWare_14……
+[2026.07.05-00.44.32:888][  0]LogStaticMesh: Built static mesh [5.78s] /Game/CityColor/Mesh/SM_BathWare_14.SM_BathWare_14
+[2026.07.05-00.44.33:172][  0]LogStaticMesh: 正在构建静态网格体SM_BathWare_13……
+[2026.07.05-00.44.38:916][  0]LogStaticMesh: Built static mesh [5.75s] /Game/CityColor/Mesh/SM_BathWare_13.SM_BathWare_13
+[2026.07.05-00.44.39:271][  0]LogStaticMesh: 正在构建静态网格体SM_BathWare_02……
+[2026.07.05-00.44.42:244][  0]LogStaticMesh: Built static mesh [2.97s] /Game/CityColor/Mesh/SM_BathWare_02.SM_BathWare_02
+[2026.07.05-00.44.42:352][  0]LogStaticMesh: 正在构建静态网格体SM_BathWare_01……
+[2026.07.05-00.44.45:213][  0]LogStaticMesh: Built static mesh [2.86s] /Game/CityColor/Mesh/SM_BathWare_01.SM_BathWare_01
+[2026.07.05-00.44.45:319][  0]LogStaticMesh: 正在构建静态网格体SM_Basket002……
+[2026.07.05-00.45.01:278][  0]LogStaticMesh: Built static mesh [15.96s] /Game/CityColor/Mesh/SM_Basket002.SM_Basket002
+[2026.07.05-00.45.01:503][  0]LogStaticMesh: 正在构建静态网格体SM_Basket001……
+[2026.07.05-00.45.01:952][  0]LogStaticMesh: Built static mesh [0.45s] /Game/CityColor/Mesh/SM_Basket001.SM_Basket001
+[2026.07.05-00.45.01:969][  0]LogStaticMesh: 正在构建静态网格体SM_001_Wash006……
+[2026.07.05-00.45.03:430][  0]LogStaticMesh: Built static mesh [1.46s] /Game/CityColor/Mesh/SM_001_Wash006.SM_001_Wash006
+[2026.07.05-00.45.03:501][  0]LogStaticMesh: 正在构建静态网格体SM_001_6Roll001……
+[2026.07.05-00.45.08:480][  0]LogStaticMesh: Built static mesh [4.98s] /Game/CityColor/Mesh/SM_001_6Roll001.SM_001_6Roll001
+[2026.07.05-00.45.08:607][  0]LogStaticMesh: 正在构建静态网格体SM_001_6Door001……
+[2026.07.05-00.45.09:343][  0]LogStaticMesh: Built static mesh [0.74s] /Game/CityColor/Mesh/SM_001_6Door001.SM_001_6Door001
+[2026.07.05-00.45.10:943][  0]LogPhysicsCore: Error: PHYSX: (D:\Build\++Fortnite\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\Cooking.cpp 198) eINVALID_PARAMETER : Cooking::cookConvexMesh: user-provided convex mesh descriptor is invalid!
+[2026.07.05-00.45.10:944][  0]LogPhysicsCore: Error: PHYSX: (D:\Build\++Fortnite\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\Cooking.cpp 198) eINVALID_PARAMETER : Cooking::cookConvexMesh: user-provided convex mesh descriptor is invalid!
+[2026.07.05-00.45.10:944][  0]LogPhysics: Warning: Failed to cook convex: /Game/CityColor/Demo/Mesh/SM_Roof_2.SM_Roof_2 3 (FlipX:0). The remaining elements will not get cooked.
+[2026.07.05-00.45.10:945][  0]LogPhysicsCore: Error: PHYSX: (D:\Build\++Fortnite\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\Cooking.cpp 198) eINVALID_PARAMETER : Cooking::cookConvexMesh: user-provided convex mesh descriptor is invalid!
+[2026.07.05-00.45.10:945][  0]LogPhysicsCore: Error: PHYSX: (D:\Build\++Fortnite\Sync\Engine\Source\ThirdParty\PhysX3\PhysX_3.4\Source\PhysXCooking\src\Cooking.cpp 198) eINVALID_PARAMETER : Cooking::cookConvexMesh: user-provided convex mesh descriptor is invalid!
+[2026.07.05-00.45.10:945][  0]LogPhysics: Warning: Failed to cook convex: /Game/CityColor/Demo/Mesh/SM_Roof_2.SM_Roof_2 3 (FlipX:1). The remaining elements will not get cooked.
+[2026.07.05-00.45.10:975][  0]LogPhysics: Warning: Attempt to build physics data for /Game/CityColor/Demo/Mesh/SM_Roof_2.SM_Roof_2:BodySetup_0 when we are unable to.
+[2026.07.05-00.45.11:716][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'model'.
+[2026.07.05-00.45.11:717][  0]LogAIModule: Creating AISystem for world model
+[2026.07.05-00.45.11:829][  0]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-00.45.11:829][  0]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[0] invalid
+[2026.07.05-00.45.11:829][  0]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-00.45.11:829][  0]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[1] invalid
+[2026.07.05-00.45.11:829][  0]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-00.45.11:829][  0]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[2] invalid
+[2026.07.05-00.45.11:829][  0]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-00.45.11:829][  0]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[3] invalid
+[2026.07.05-00.45.11:829][  0]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-00.45.11:829][  0]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[4] invalid
+[2026.07.05-00.45.11:829][  0]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-00.45.11:829][  0]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[5] invalid
+[2026.07.05-00.45.11:836][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.07.05-00.45.11:848][  0]LogUObjectHash: Compacting FUObjectHashTables data took   1.17ms
+[2026.07.05-00.45.11:876][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.07.05-00.45.11:877][  0]MapCheck: 地图检测完成：0个错误、0个警告、完成用时0.371毫秒。
+[2026.07.05-00.45.11:877][  0]LogFileHelpers: Loading map 'model' took 164.062
+[2026.07.05-00.45.11:998][  0]LogUnrealEdMisc: Total Editor Startup Time, took 178.816
+[2026.07.05-00.45.12:215][  0]LogWindowsTextInputMethodSystem: Display: IME system activated using TSF (微软拼音).
+[2026.07.05-00.45.12:538][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.07.05-00.45.12:561][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.07.05-00.45.12:574][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.07.05-00.45.12:586][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.07.05-00.45.12:771][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy populated in 0.0192 seconds. Added 3822 classes and 928 folders.
+[2026.07.05-00.45.13:047][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'WidgetCarousel' in 0.0009 seconds. Added 0 classes and 0 folders.
+[2026.07.05-00.45.13:331][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2026.07.05-00.45.13:331][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.13:331][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2026.07.05-00.45.13:331][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/FP_FirstPerson.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.13:331][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/FP_FirstPerson.upack)
+[2026.07.05-00.45.13:331][  0]LogPakFile: OnPakFileMounted2Time == 0.000210
+[2026.07.05-00.45.13:360][  0]LogPakFile: PakFile PrimaryIndexSize=189
+[2026.07.05-00.45.13:360][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.13:360][  0]LogPakFile: PakFile FullDirectoryIndexSize=152
+[2026.07.05-00.45.13:360][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/FP_FirstPersonBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.13:360][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/FP_FirstPersonBP.upack)
+[2026.07.05-00.45.13:360][  0]LogPakFile: OnPakFileMounted2Time == 0.000173
+[2026.07.05-00.45.13:505][  0]LogPakFile: PakFile PrimaryIndexSize=191
+[2026.07.05-00.45.13:505][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.13:505][  0]LogPakFile: PakFile FullDirectoryIndexSize=160
+[2026.07.05-00.45.13:505][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/MobileStarterContent.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.13:505][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/MobileStarterContent.upack)
+[2026.07.05-00.45.13:505][  0]LogPakFile: OnPakFileMounted2Time == 0.000175
+[2026.07.05-00.45.13:514][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2026.07.05-00.45.13:514][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.13:514][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2026.07.05-00.45.13:514][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/StarterContent.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.13:514][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/StarterContent.upack)
+[2026.07.05-00.45.13:515][  0]LogPakFile: OnPakFileMounted2Time == 0.000189
+[2026.07.05-00.45.13:560][  0]LogPakFile: PakFile PrimaryIndexSize=190
+[2026.07.05-00.45.13:560][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.13:560][  0]LogPakFile: PakFile FullDirectoryIndexSize=154
+[2026.07.05-00.45.13:560][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_2DSideScroller.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.13:560][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_2DSideScroller.upack)
+[2026.07.05-00.45.13:560][  0]LogPakFile: OnPakFileMounted2Time == 0.000185
+[2026.07.05-00.45.13:570][  0]LogPakFile: PakFile PrimaryIndexSize=192
+[2026.07.05-00.45.13:570][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.13:570][  0]LogPakFile: PakFile FullDirectoryIndexSize=158
+[2026.07.05-00.45.13:570][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_2DSideScrollerBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.13:570][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_2DSideScrollerBP.upack)
+[2026.07.05-00.45.13:570][  0]LogPakFile: OnPakFileMounted2Time == 0.000170
+[2026.07.05-00.45.13:672][  0]LogPakFile: PakFile PrimaryIndexSize=182
+[2026.07.05-00.45.13:673][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.13:673][  0]LogPakFile: PakFile FullDirectoryIndexSize=138
+[2026.07.05-00.45.13:673][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Flying.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.13:673][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Flying.upack)
+[2026.07.05-00.45.13:673][  0]LogPakFile: OnPakFileMounted2Time == 0.000173
+[2026.07.05-00.45.13:929][  0]LogPakFile: PakFile PrimaryIndexSize=184
+[2026.07.05-00.45.13:929][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.13:929][  0]LogPakFile: PakFile FullDirectoryIndexSize=142
+[2026.07.05-00.45.13:929][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_FlyingBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.13:929][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_FlyingBP.upack)
+[2026.07.05-00.45.13:929][  0]LogPakFile: OnPakFileMounted2Time == 0.000171
+[2026.07.05-00.45.13:982][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2026.07.05-00.45.13:982][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.13:982][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2026.07.05-00.45.13:982][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_HandheldARBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.13:982][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_HandheldARBP.upack)
+[2026.07.05-00.45.13:983][  0]LogPakFile: OnPakFileMounted2Time == 0.000177
+[2026.07.05-00.45.14:158][  0]LogPakFile: PakFile PrimaryIndexSize=182
+[2026.07.05-00.45.14:158][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.14:158][  0]LogPakFile: PakFile FullDirectoryIndexSize=138
+[2026.07.05-00.45.14:159][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Puzzle.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.14:159][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Puzzle.upack)
+[2026.07.05-00.45.14:159][  0]LogPakFile: OnPakFileMounted2Time == 0.000196
+[2026.07.05-00.45.14:189][  0]LogPakFile: PakFile PrimaryIndexSize=184
+[2026.07.05-00.45.14:189][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.14:189][  0]LogPakFile: PakFile FullDirectoryIndexSize=142
+[2026.07.05-00.45.14:189][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_PuzzleBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.14:189][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_PuzzleBP.upack)
+[2026.07.05-00.45.14:189][  0]LogPakFile: OnPakFileMounted2Time == 0.000173
+[2026.07.05-00.45.14:205][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2026.07.05-00.45.14:205][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.14:205][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2026.07.05-00.45.14:205][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Rolling.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.14:205][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Rolling.upack)
+[2026.07.05-00.45.14:205][  0]LogPakFile: OnPakFileMounted2Time == 0.000171
+[2026.07.05-00.45.14:241][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2026.07.05-00.45.14:241][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.14:241][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2026.07.05-00.45.14:241][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_RollingBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.14:241][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_RollingBP.upack)
+[2026.07.05-00.45.14:241][  0]LogPakFile: OnPakFileMounted2Time == 0.000175
+[2026.07.05-00.45.14:377][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2026.07.05-00.45.14:377][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.14:377][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2026.07.05-00.45.14:377][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_SideScroller.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.14:377][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_SideScroller.upack)
+[2026.07.05-00.45.14:378][  0]LogPakFile: OnPakFileMounted2Time == 0.000174
+[2026.07.05-00.45.14:455][  0]LogPakFile: PakFile PrimaryIndexSize=190
+[2026.07.05-00.45.14:455][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.14:455][  0]LogPakFile: PakFile FullDirectoryIndexSize=154
+[2026.07.05-00.45.14:455][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_SideScrollerBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.14:455][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_SideScrollerBP.upack)
+[2026.07.05-00.45.14:455][  0]LogPakFile: OnPakFileMounted2Time == 0.000175
+[2026.07.05-00.45.14:685][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2026.07.05-00.45.14:685][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.14:685][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2026.07.05-00.45.14:685][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_ThirdPerson.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.14:685][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_ThirdPerson.upack)
+[2026.07.05-00.45.14:685][  0]LogPakFile: OnPakFileMounted2Time == 0.000175
+[2026.07.05-00.45.14:744][  0]LogPakFile: PakFile PrimaryIndexSize=189
+[2026.07.05-00.45.14:744][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.14:744][  0]LogPakFile: PakFile FullDirectoryIndexSize=152
+[2026.07.05-00.45.14:744][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_ThirdPersonBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.14:744][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_ThirdPersonBP.upack)
+[2026.07.05-00.45.14:744][  0]LogPakFile: OnPakFileMounted2Time == 0.000173
+[2026.07.05-00.45.14:853][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2026.07.05-00.45.14:853][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.14:853][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2026.07.05-00.45.14:853][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TopDown.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.14:853][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TopDown.upack)
+[2026.07.05-00.45.14:853][  0]LogPakFile: OnPakFileMounted2Time == 0.000127
+[2026.07.05-00.45.14:917][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2026.07.05-00.45.14:917][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.14:917][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2026.07.05-00.45.14:917][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TopDownBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.14:917][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TopDownBP.upack)
+[2026.07.05-00.45.14:917][  0]LogPakFile: OnPakFileMounted2Time == 0.000101
+[2026.07.05-00.45.14:924][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2026.07.05-00.45.14:924][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.14:924][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2026.07.05-00.45.14:924][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TwinStick.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.14:924][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TwinStick.upack)
+[2026.07.05-00.45.14:925][  0]LogPakFile: OnPakFileMounted2Time == 0.000188
+[2026.07.05-00.45.14:968][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2026.07.05-00.45.14:968][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.14:968][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2026.07.05-00.45.14:968][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TwinStickBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.14:968][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TwinStickBP.upack)
+[2026.07.05-00.45.14:968][  0]LogPakFile: OnPakFileMounted2Time == 0.000067
+[2026.07.05-00.45.14:979][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2026.07.05-00.45.14:979][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.14:979][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2026.07.05-00.45.14:979][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Vehicle.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.14:979][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Vehicle.upack)
+[2026.07.05-00.45.14:979][  0]LogPakFile: OnPakFileMounted2Time == 0.000059
+[2026.07.05-00.45.15:089][  0]LogPakFile: PakFile PrimaryIndexSize=186
+[2026.07.05-00.45.15:089][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.15:089][  0]LogPakFile: PakFile FullDirectoryIndexSize=146
+[2026.07.05-00.45.15:089][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleAdv.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.15:089][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleAdv.upack)
+[2026.07.05-00.45.15:089][  0]LogPakFile: OnPakFileMounted2Time == 0.000047
+[2026.07.05-00.45.15:146][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2026.07.05-00.45.15:146][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.15:146][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2026.07.05-00.45.15:146][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleAdvBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.15:146][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleAdvBP.upack)
+[2026.07.05-00.45.15:147][  0]LogPakFile: OnPakFileMounted2Time == 0.000181
+[2026.07.05-00.45.15:154][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2026.07.05-00.45.15:155][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.15:155][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2026.07.05-00.45.15:155][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.15:155][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleBP.upack)
+[2026.07.05-00.45.15:155][  0]LogPakFile: OnPakFileMounted2Time == 0.000214
+[2026.07.05-00.45.15:355][  0]LogPakFile: PakFile PrimaryIndexSize=192
+[2026.07.05-00.45.15:355][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.07.05-00.45.15:355][  0]LogPakFile: PakFile FullDirectoryIndexSize=158
+[2026.07.05-00.45.15:355][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VirtualRealityBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.07.05-00.45.15:355][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VirtualRealityBP.upack)
+[2026.07.05-00.45.15:355][  0]LogPakFile: OnPakFileMounted2Time == 0.000084
+[2026.07.05-00.45.16:348][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'AddContentDialog' in 0.0004 seconds. Added 0 classes and 0 folders.
+[2026.07.05-00.45.16:354][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'SceneOutliner' in 0.0004 seconds. Added 2 classes and 0 folders.
+[2026.07.05-00.45.16:501][  0]LogSlate: Took 0.075969 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2026.07.05-00.45.16:503][  0]LogSlate: Took 0.001679 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2026.07.05-00.45.16:529][  0]LogSlate: Took 0.025103 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' (3848K)
+[2026.07.05-00.45.16:532][  0]LogSlate: Took 0.002485 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2026.07.05-00.45.16:666][  0]LogRenderer: Reallocating scene render targets to support 912x360 Format 10 NumSamples 1 (Frame:1).
+[2026.07.05-00.45.17:410][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'HierarchicalLODOutliner' in 0.0013 seconds. Added 0 classes and 0 folders.
+[2026.07.05-00.45.17:410][  0]LogLoad: (Engine Initialization) Total time: 184.23 seconds
+[2026.07.05-00.45.17:410][  0]LogLoad: (Engine Initialization) Total Blueprint compile time: 0.00 seconds
+[2026.07.05-00.45.17:682][  0]LogAssetRegistry: Asset discovery search completed in 176.5612 seconds
+[2026.07.05-00.45.17:833][  0]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000004 seconds (updated 0 objects)
+[2026.07.05-00.45.17:846][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2026.07.05-00.45.18:635][  0]LogSlate: Took 0.164685 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansMono.ttf' (77K)
+[2026.07.05-00.45.18:880][  2]LogSlate: Took 0.110505 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2026.07.05-00.49.23:273][430]LogSlate: Window '消息日志' being destroyed
+[2026.07.05-00.49.23:280][430]LogSlate: Window '消息日志' being destroyed
+[2026.07.05-00.49.45:369][ 25]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (SM_Wall_03)
+[2026.07.05-00.49.51:410][706]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (SM_WashingMachine002)
+[2026.07.05-00.49.52:634][838]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (SM_WashingMachine001)
+[2026.07.05-00.49.56:074][235]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (SM_WashingMachine001)
+[2026.07.05-00.49.57:726][423]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (SM_WashingMachine001)
+[2026.07.05-00.50.08:583][709]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (SM_WashingMachine001)
+[2026.07.05-00.50.12:981][185]LogSlate: Took 0.002246 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2026.07.05-00.50.13:003][185]LogAssetEditorSubsystem: Opening Asset editor for StaticMesh /Game/CityColor/Mesh/SM_WashingMachine001.SM_WashingMachine001
+[2026.07.05-00.50.13:128][185]LogTexture: Default maximum texture size for cubemaps generated from long-lat sources has been changed from 512 to unlimited. In order to preserve old behaiour for '/Engine/EditorMaterials/AssetViewer/EpicQuadPanorama_CC+EV1.EpicQuadPanorama_CC+EV1', its maximum texture size has been explicitly set to 512.
+[2026.07.05-00.50.13:289][185]LogTexture: Default maximum texture size for cubemaps generated from long-lat sources has been changed from 512 to unlimited. In order to preserve old behaiour for '/Engine/MapTemplates/Sky/SunsetAmbientCubemap.SunsetAmbientCubemap', its maximum texture size has been explicitly set to 512.
+[2026.07.05-00.50.13:914][185]LogRenderer: Reallocating scene render targets to support 912x588 Format 10 NumSamples 1 (Frame:1).
+[2026.07.05-00.50.16:916][400]LogSlate: Window 'SM_WashingMachine001' being destroyed
+[2026.07.05-00.50.16:936][400]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.07.05-00.50.16:936][400]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.07.05-00.50.26:851][294]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_decoLaun.T_decoLaun
+[2026.07.05-00.50.26:862][294]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'TextureEditor' in 0.0004 seconds. Added 1 classes and 2 folders.
+[2026.07.05-00.50.45:312][743]LogSlate: Window 'T_decoLaun' being destroyed
+[2026.07.05-00.50.53:783][532]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_Door_03.T_Door_03
+[2026.07.05-00.51.02:261][155]LogSlate: Window 'T_Door_03' being destroyed
+[2026.07.05-00.51.03:899][281]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_Wash_01.T_Wash_01
+[2026.07.05-00.51.09:029][628]LogSlate: Window 'T_Wash_01' being destroyed
+[2026.07.05-00.51.10:235][708]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_Wash_02.T_Wash_02
+[2026.07.05-00.51.14:513][ 33]LogSlate: Window 'T_Wash_02' being destroyed
+[2026.07.05-01.27.39:616][650]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (SM_WashingMachine002)
+[2026.07.05-01.27.42:282][943]LogAssetEditorSubsystem: Opening Asset editor for StaticMesh /Game/CityColor/Mesh/SM_WashingMachine002.SM_WashingMachine002
+[2026.07.05-01.28.08:095][820]LogSlate: Window 'SM_WashingMachine002' being destroyed
+[2026.07.05-01.28.08:106][820]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.07.05-01.28.08:106][820]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.07.05-01.28.08:637][863]LogSlate: Took 0.003982 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2026.07.05-01.28.46:794][534]LogSlate: Window '编辑器偏好设置' being destroyed
+[2026.07.05-01.29.32:399][629]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_BathWare_22.T_BathWare_22
+[2026.07.05-01.29.49:162][123]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_BathWare_23.T_BathWare_23
+[2026.07.05-01.30.35:564][550]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_BathWare_22.T_BathWare_22
+[2026.07.05-01.30.48:942][137]LogEditorFactories: Performing atomic reimport of [E:/图片/字符替换规则 (7).png]
+[2026.07.05-01.30.48:946][137]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/图片/字符替换规则 (7).png)
+[2026.07.05-01.30.49:074][137]LogTexture: Display: 正在编译纹理：T_BathWare_22（BGRA8、6256X670）
+[2026.07.05-01.30.49:253][137]LogEditorFactories: -- imported successfully
+[2026.07.05-01.30.51:085][251]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_BathWare_23.T_BathWare_23
+[2026.07.05-01.31.24:367][249]LogUObjectHash: Compacting FUObjectHashTables data took   1.99ms
+[2026.07.05-01.31.24:391][249]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/CityColor/Map/model' took 0.046
+[2026.07.05-01.31.24:393][249]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/CityColor/Texture/T_BathWare_22] ([1] browsable assets)...
+[2026.07.05-01.31.24:396][249]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/CityColor/Texture/T_BathWare_22.T_BathWare_22]
+[2026.07.05-01.31.24:397][249]OBJ SavePackage: Finished generating thumbnails for package [/Game/CityColor/Texture/T_BathWare_22]
+[2026.07.05-01.31.24:497][249]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_BathWare_22_Auto1967BF9EF442B8937DD85E192F5C11CD4.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Autosaves/Game/CityColor/Texture/T_BathWare_22_Auto1.uasset'
+[2026.07.05-01.31.24:498][249]LogFileHelpers: Auto-saving content packages took 0.108
+[2026.07.05-01.31.52:183][504]LogEditorFactories: Performing atomic reimport of [E:/图片/005.png]
+[2026.07.05-01.31.52:194][504]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/图片/005.png)
+[2026.07.05-01.31.52:386][504]LogTexture: Display: 正在编译纹理：T_BathWare_23（BGRA8、1700X2466）
+[2026.07.05-01.31.52:562][504]LogEditorFactories: -- imported successfully
+[2026.07.05-01.31.54:341][624]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_BathWare_24.T_BathWare_24
+[2026.07.05-01.32.25:289][894]LogEditorFactories: Performing atomic reimport of [E:/图片/001.png]
+[2026.07.05-01.32.25:294][894]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/图片/001.png)
+[2026.07.05-01.32.25:308][894]LogTexture: Display: 正在编译纹理：T_BathWare_24（BGRA8、1260X480）
+[2026.07.05-01.32.25:453][894]LogTexture: Display: 正在编译纹理：T_BathWare_24（BGRA8、3318X1264）
+[2026.07.05-01.32.25:647][894]LogEditorFactories: -- imported successfully
+[2026.07.05-01.32.28:748][ 99]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_BathWare_25.T_BathWare_25
+[2026.07.05-01.33.31:669][809]LogEditorFactories: Performing atomic reimport of [E:/图片/003.png]
+[2026.07.05-01.33.31:683][809]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/图片/003.png)
+[2026.07.05-01.33.31:695][809]LogTexture: Display: 正在编译纹理：T_BathWare_25（BGRA8、700X700）
+[2026.07.05-01.33.31:902][809]LogTexture: Display: 正在编译纹理：T_BathWare_25（BGRA8、2048X2048）
+[2026.07.05-01.33.32:075][809]LogEditorFactories: -- imported successfully
+[2026.07.05-01.33.37:414][216]LogUObjectHash: Compacting FUObjectHashTables data took   0.77ms
+[2026.07.05-01.33.38:607][216]LogSlate: Window '保存内容' being destroyed
+[2026.07.05-01.33.38:850][216]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_BathWare_2280642F9E4D2CCAE9DA83ADBA2E4191D6.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_BathWare_22.uasset'
+[2026.07.05-01.33.39:165][216]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_BathWare_23769C17DA4431E59DA3793B990A6C9ACB.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_BathWare_23.uasset'
+[2026.07.05-01.33.39:358][216]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_BathWare_24E434B4344E7006CBF8442591120B129E.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_BathWare_24.uasset'
+[2026.07.05-01.33.39:387][216]LogTexture: Display: 正在编译纹理：T_BathWare_25（OODLE_AutoDXT、2048X2048）
+[2026.07.05-01.33.39:668][216]LogTextureFormatOodle: Display: non-RDO encode 2048 x 2048 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-01.33.39:973][216]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_BathWare_25653E9EF847480D6E7633C2BC00AA3D4D.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_BathWare_25.uasset'
+[2026.07.05-01.33.40:007][216]AssetCheck: New page: 资产保存：多个资产
+[2026.07.05-01.33.40:007][216]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_BathWare_23.T_BathWare_23
+[2026.07.05-01.33.40:007][216]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_BathWare_25.T_BathWare_25
+[2026.07.05-01.33.40:007][216]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_BathWare_24.T_BathWare_24
+[2026.07.05-01.33.40:007][216]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_BathWare_22.T_BathWare_22
+[2026.07.05-01.34.08:113][490]LogEditorFactories: Performing atomic reimport of [E:/图片/004.png]
+[2026.07.05-01.34.08:129][490]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/图片/004.png)
+[2026.07.05-01.34.08:334][490]LogTexture: Display: 正在编译纹理：T_as20210827aa15（BGRA8、1972X2126）
+[2026.07.05-01.34.08:502][490]LogEditorFactories: -- imported successfully
+[2026.07.05-01.34.24:105][172]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_Deco_01.T_Deco_01
+[2026.07.05-01.34.40:132][707]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_Deco_02.T_Deco_02
+[2026.07.05-01.41.24:617][504]LogUObjectHash: Compacting FUObjectHashTables data took   0.72ms
+[2026.07.05-01.41.24:624][504]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/CityColor/Map/model' took 0.031
+[2026.07.05-01.41.24:624][504]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/CityColor/Texture/T_as20210827aa15] ([1] browsable assets)...
+[2026.07.05-01.41.24:653][504]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/CityColor/Texture/T_as20210827aa15.T_as20210827aa15]
+[2026.07.05-01.41.24:653][504]OBJ SavePackage: Finished generating thumbnails for package [/Game/CityColor/Texture/T_as20210827aa15]
+[2026.07.05-01.41.24:974][504]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_as20210827aa15_Auto238E697654D79BA01DEE270851889BADA.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Autosaves/Game/CityColor/Texture/T_as20210827aa15_Auto2.uasset'
+[2026.07.05-01.41.24:976][504]LogFileHelpers: Auto-saving content packages took 0.352
+[2026.07.05-02.04.13:517][639]LogEditorFactories: Performing atomic reimport of [E:/图片/QQ图片20260609061008.png]
+[2026.07.05-02.04.13:521][639]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/图片/QQ图片20260609061008.png)
+[2026.07.05-02.04.13:574][639]LogTexture: Display: 正在编译纹理：T_znzmoModel-1114900505-0054（BGRA8、1136X942）
+[2026.07.05-02.04.13:635][639]LogEditorFactories: -- imported successfully
+[2026.07.05-02.04.16:776][947]LogUObjectHash: Compacting FUObjectHashTables data took   0.41ms
+[2026.07.05-02.04.16:783][947]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/CityColor/Map/model' took 0.014
+[2026.07.05-02.04.16:784][947]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/CityColor/Texture/T_znzmoModel-1114900505-0054] ([1] browsable assets)...
+[2026.07.05-02.04.16:790][947]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/CityColor/Texture/T_znzmoModel-1114900505-0054.T_znzmoModel-1114900505-0054]
+[2026.07.05-02.04.16:790][947]OBJ SavePackage: Finished generating thumbnails for package [/Game/CityColor/Texture/T_znzmoModel-1114900505-0054]
+[2026.07.05-02.04.16:867][947]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_znzmoModel-1114900505-0054_Aut72FEE40246009F15884E388190318474.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Autosaves/Game/CityColor/Texture/T_znzmoModel-1114900505-0054_Auto3.uasset'
+[2026.07.05-02.04.16:869][947]LogFileHelpers: Auto-saving content packages took 0.085
+[2026.07.05-02.04.17:255][986]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_znzmoModel-1114900505-0055.T_znzmoModel-1114900505-0055
+[2026.07.05-02.04.29:935][647]LogEditorFactories: Performing atomic reimport of [E:/图片/001.png]
+[2026.07.05-02.04.29:941][647]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/图片/001.png)
+[2026.07.05-02.04.30:083][647]LogTexture: Display: 正在编译纹理：T_znzmoModel-1114900505-0055（BGRA8、3318X1264）
+[2026.07.05-02.04.30:264][647]LogEditorFactories: -- imported successfully
+[2026.07.05-02.04.34:027][975]LogUObjectHash: Compacting FUObjectHashTables data took   1.16ms
+[2026.07.05-02.04.34:081][975]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/model4F802D5947851FDA1BA8AA8E1B22E0C3.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Map/model.umap'
+[2026.07.05-02.04.35:100][975]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/model_BuiltData70237E194F359406E20B25AADABD6AF8.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Map/model_BuiltData.uasset'
+[2026.07.05-02.04.35:117][975]AssetCheck: New page: 资产保存：多个资产
+[2026.07.05-02.04.35:117][975]LogContentValidation: Display: 正在验证MapBuildDataRegistry /Game/CityColor/Map/model_BuiltData.model_BuiltData
+[2026.07.05-02.04.35:117][975]LogContentValidation: Display: 正在验证World /Game/CityColor/Map/model.model
+[2026.07.05-02.04.36:027][ 73]LogUObjectHash: Compacting FUObjectHashTables data took   0.35ms
+[2026.07.05-02.04.37:450][ 73]LogSlate: Window '保存内容' being destroyed
+[2026.07.05-02.04.37:862][ 73]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_as20210827aa150980ECE743AE2DD5C751C9960E84119F.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_as20210827aa15.uasset'
+[2026.07.05-02.04.37:939][ 73]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_znzmoModel-1114900505-00543447C8064136C095C52141A2CBA4A5D3.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_znzmoModel-1114900505-0054.uasset'
+[2026.07.05-02.04.38:140][ 73]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_znzmoModel-1114900505-00554B94FAE64883EC0DB0E90DA1D240A9D0.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_znzmoModel-1114900505-0055.uasset'
+[2026.07.05-02.04.38:163][ 73]AssetCheck: New page: 资产保存：多个资产
+[2026.07.05-02.04.38:164][ 73]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_znzmoModel-1114900505-0055.T_znzmoModel-1114900505-0055
+[2026.07.05-02.04.38:164][ 73]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_as20210827aa15.T_as20210827aa15
+[2026.07.05-02.04.38:164][ 73]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_znzmoModel-1114900505-0054.T_znzmoModel-1114900505-0054
+[2026.07.05-02.05.04:694][  2]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_Deco_01.T_Deco_01
+[2026.07.05-02.09.15:370][921]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_Wash_01.T_Wash_01
+[2026.07.05-02.32.39:570][508]LogEditorFactories: Performing atomic reimport of [E:/需要修改的图片/字符替换规则 (8).png]
+[2026.07.05-02.32.39:578][508]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/需要修改的图片/字符替换规则 (8).png)
+[2026.07.05-02.32.39:706][508]LogTexture: Display: 正在编译纹理：T_Deco_01（OODLE_AutoDXT、2048X2048）
+[2026.07.05-02.32.40:018][508]LogTextureFormatOodle: Display: non-RDO encode 2048 x 2048 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-02.32.40:018][508]LogTextureFormatOodle: Display: non-RDO encode 1024 x 1024 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-02.32.40:018][508]LogEditorFactories: -- imported successfully
+[2026.07.05-02.32.41:161][581]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_Deco_01.T_Deco_01
+[2026.07.05-02.32.52:074][637]LogUObjectHash: Compacting FUObjectHashTables data took   0.47ms
+[2026.07.05-02.32.52:121][637]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/modelE1834E3F4443B9C844A93AA5B1363CDC.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Map/model.umap'
+[2026.07.05-02.32.52:786][637]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/model_BuiltDataF5CF44ED459F46FC574D0B896D5FEC7C.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Map/model_BuiltData.uasset'
+[2026.07.05-02.32.52:833][637]AssetCheck: New page: 资产保存：多个资产
+[2026.07.05-02.32.52:833][637]LogContentValidation: Display: 正在验证MapBuildDataRegistry /Game/CityColor/Map/model_BuiltData.model_BuiltData
+[2026.07.05-02.32.52:833][637]LogContentValidation: Display: 正在验证World /Game/CityColor/Map/model.model
+[2026.07.05-02.32.52:944][649]LogUObjectHash: Compacting FUObjectHashTables data took   0.29ms
+[2026.07.05-02.32.55:104][649]LogSlate: Window '保存内容' being destroyed
+[2026.07.05-02.32.55:171][649]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/CityColor/Texture/T_Deco_01" FILE="../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Deco_01.uasset" SILENT=true
+[2026.07.05-02.32.55:362][649]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_Deco_01DF28CDBC40AB36FE2A1ABFA932CE12AE.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Deco_01.uasset'
+[2026.07.05-02.32.55:379][649]AssetCheck: New page: 资产保存：T_Deco_01
+[2026.07.05-02.32.55:379][649]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_Deco_01.T_Deco_01
+[2026.07.05-07.06.59:551][412]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_Deco_02.T_Deco_02
+[2026.07.05-07.07.10:258][917]LogEditorFactories: Performing atomic reimport of [E:/需要修改的图片/字符替换规则 (9).png]
+[2026.07.05-07.07.10:277][917]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/需要修改的图片/字符替换规则 (9).png)
+[2026.07.05-07.07.10:451][917]LogTexture: Display: 正在编译纹理：T_Deco_02（OODLE_AutoDXT、2048X2048）
+[2026.07.05-07.07.11:186][917]LogTextureFormatOodle: Display: non-RDO encode 1024 x 1024 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-07.07.11:186][917]LogTextureFormatOodle: Display: non-RDO encode 2048 x 2048 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-07.07.11:199][917]LogEditorFactories: -- imported successfully
+[2026.07.05-07.07.15:643][270]LogUObjectHash: Compacting FUObjectHashTables data took   0.52ms
+[2026.07.05-07.07.17:042][270]LogSlate: Window '保存内容' being destroyed
+[2026.07.05-07.07.17:092][270]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/CityColor/Texture/T_Deco_02" FILE="../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Deco_02.uasset" SILENT=true
+[2026.07.05-07.07.17:508][270]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_Deco_029BA2780D4F0C9C67724CA6B9C1EEC3AF.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Deco_02.uasset'
+[2026.07.05-07.07.17:521][270]AssetCheck: New page: 资产保存：T_Deco_02
+[2026.07.05-07.07.17:521][270]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_Deco_02.T_Deco_02
+[2026.07.05-07.25.06:656][359]LogEditorFactories: Performing atomic reimport of [E:/需要修改的图片/字符替换规则 (9).png]
+[2026.07.05-07.25.06:674][359]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/需要修改的图片/字符替换规则 (9).png)
+[2026.07.05-07.25.06:862][359]LogTexture: Display: 正在编译纹理：T_Deco_02（OODLE_AutoDXT、2048X2048）
+[2026.07.05-07.25.07:455][359]LogTextureFormatOodle: Display: non-RDO encode 2048 x 2048 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-07.25.07:455][359]LogTextureFormatOodle: Display: non-RDO encode 1024 x 1024 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-07.25.07:455][359]LogEditorFactories: -- imported successfully
+[2026.07.05-07.25.10:878][664]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_Deco_05.T_Deco_05
+[2026.07.05-07.25.18:648][104]LogEditorFactories: Performing atomic reimport of [E:/需要修改的图片/字符替换规则 (10).png]
+[2026.07.05-07.25.18:651][104]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/需要修改的图片/字符替换规则 (10).png)
+[2026.07.05-07.25.18:802][104]LogTexture: Display: 正在编译纹理：T_Deco_05（OODLE_AutoDXT、1376X3200）
+[2026.07.05-07.25.18:982][104]LogTextureFormatOodle: Display: non-RDO encode 1376 x 3200 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-07.25.18:997][104]LogEditorFactories: -- imported successfully
+[2026.07.05-07.25.25:390][458]LogEditorFactories: Performing atomic reimport of [E:/需要修改的图片/字符替换规则 (11).png]
+[2026.07.05-07.25.25:398][458]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/需要修改的图片/字符替换规则 (11).png)
+[2026.07.05-07.25.25:557][458]LogTexture: Display: 正在编译纹理：T_Deco_06（OODLE_AutoDXT、1856X2240）
+[2026.07.05-07.25.25:756][458]LogTextureFormatOodle: Display: non-RDO encode 1856 x 2240 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-07.25.25:773][458]LogEditorFactories: -- imported successfully
+[2026.07.05-07.25.45:194][ 18]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_decoLaun.T_decoLaun
+[2026.07.05-07.25.46:346][131]LogUObjectHash: Compacting FUObjectHashTables data took   7.16ms
+[2026.07.05-07.25.46:358][131]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/CityColor/Map/model' took 0.035
+[2026.07.05-07.25.46:362][131]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/CityColor/Texture/T_Deco_02] ([1] browsable assets)...
+[2026.07.05-07.25.46:372][131]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/CityColor/Texture/T_Deco_02.T_Deco_02]
+[2026.07.05-07.25.46:372][131]OBJ SavePackage: Finished generating thumbnails for package [/Game/CityColor/Texture/T_Deco_02]
+[2026.07.05-07.25.46:718][131]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_Deco_02_Auto4DEA87F52445377F0F3974EBFB7FB5D87.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Autosaves/Game/CityColor/Texture/T_Deco_02_Auto4.uasset'
+[2026.07.05-07.25.46:721][131]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/CityColor/Texture/T_Deco_05] ([1] browsable assets)...
+[2026.07.05-07.25.46:726][131]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/CityColor/Texture/T_Deco_05.T_Deco_05]
+[2026.07.05-07.25.46:726][131]OBJ SavePackage: Finished generating thumbnails for package [/Game/CityColor/Texture/T_Deco_05]
+[2026.07.05-07.25.46:822][131]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_Deco_05_Auto420E3A0144C13EF5BCEB4B9B93475F7CE.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Autosaves/Game/CityColor/Texture/T_Deco_05_Auto4.uasset'
+[2026.07.05-07.25.46:824][131]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/CityColor/Texture/T_Deco_06] ([1] browsable assets)...
+[2026.07.05-07.25.46:835][131]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/CityColor/Texture/T_Deco_06.T_Deco_06]
+[2026.07.05-07.25.46:835][131]OBJ SavePackage: Finished generating thumbnails for package [/Game/CityColor/Texture/T_Deco_06]
+[2026.07.05-07.25.47:059][131]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_Deco_06_Auto49DEF4DC84BB2986E52EDEAB5B88ED425.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Autosaves/Game/CityColor/Texture/T_Deco_06_Auto4.uasset'
+[2026.07.05-07.25.47:061][131]LogFileHelpers: Auto-saving content packages took 0.703
+[2026.07.05-07.26.01:446][691]LogEditorFactories: Performing atomic reimport of [E:/需要修改的图片/字符替换规则 (12).png]
+[2026.07.05-07.26.01:454][691]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/需要修改的图片/字符替换规则 (12).png)
+[2026.07.05-07.26.01:663][691]LogTexture: Display: 正在编译纹理：T_decoLaun（OODLE_AutoDXT、4096X960）
+[2026.07.05-07.26.01:858][691]LogTextureFormatOodle: Display: non-RDO encode 4096 x 960 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-07.26.01:872][691]LogEditorFactories: -- imported successfully
+[2026.07.05-07.26.12:731][149]LogEditorFactories: Performing atomic reimport of [E:/需要修改的图片/T_Door_03.jpg]
+[2026.07.05-07.26.12:731][149]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/需要修改的图片/T_Door_03.jpg)
+[2026.07.05-07.26.12:773][149]LogTexture: Display: 正在编译纹理：T_Door_03（OODLE_AutoDXT、288X364）
+[2026.07.05-07.26.12:794][149]LogEditorFactories: -- imported successfully
+[2026.07.05-07.26.27:349][952]LogEditorFactories: Performing atomic reimport of [E:/需要修改的图片/字符替换规则 (14).png]
+[2026.07.05-07.26.27:357][952]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/需要修改的图片/字符替换规则 (14).png)
+[2026.07.05-07.26.27:559][952]LogTexture: Display: 正在编译纹理：T_Wash_15（OODLE_AutoDXT、1696X2240）
+[2026.07.05-07.26.27:760][952]LogTextureFormatOodle: Display: non-RDO encode 1696 x 2240 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-07.26.27:776][952]LogEditorFactories: -- imported successfully
+[2026.07.05-07.26.31:910][221]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_Door_03.T_Door_03
+[2026.07.05-07.26.38:660][776]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/CityColor/Texture/T_decoLaun.T_decoLaun
+[2026.07.05-07.26.55:758][608]LogEditorFactories: Performing atomic reimport of [E:/需要修改的图片/字符替换规则 (13).png]
+[2026.07.05-07.26.55:768][608]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/需要修改的图片/字符替换规则 (13).png)
+[2026.07.05-07.26.55:922][608]LogTexture: Display: 正在编译纹理：T_Door_03（OODLE_AutoDXT、1792X2272）
+[2026.07.05-07.26.56:139][608]LogTextureFormatOodle: Display: non-RDO encode 1792 x 2272 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-07.26.56:154][608]LogEditorFactories: -- imported successfully
+[2026.07.05-07.33.42:728][735]LogEditorFactories: Performing atomic reimport of [E:/需要修改的图片/字符替换规则 (15).png]
+[2026.07.05-07.33.42:733][735]LogFactory: FactoryCreateFile: Texture2D with ReimportTextureFactory (0 0 E:/需要修改的图片/字符替换规则 (15).png)
+[2026.07.05-07.33.42:857][735]LogTexture: Display: 正在编译纹理：T_Deco_08（OODLE_AutoDXT、2048X2048）
+[2026.07.05-07.33.43:179][735]LogTextureFormatOodle: Display: non-RDO encode 2048 x 2048 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-07.33.43:179][735]LogTextureFormatOodle: Display: non-RDO encode 1024 x 1024 x 1 to format OODLE_AutoDXT (Oodle OodleTex_BC1_WithTransparency) lambda=0 effort=20 
+[2026.07.05-07.33.43:179][735]LogEditorFactories: -- imported successfully
+[2026.07.05-07.33.53:623][861]LogUObjectHash: Compacting FUObjectHashTables data took   0.77ms
+[2026.07.05-07.33.55:364][861]LogSlate: Window '保存内容' being destroyed
+[2026.07.05-07.33.55:431][861]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/CityColor/Texture/T_Deco_02" FILE="../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Deco_02.uasset" SILENT=true
+[2026.07.05-07.33.55:790][861]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_Deco_02D8EFFFD8454CEE8B768FCA81081800EE.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Deco_02.uasset'
+[2026.07.05-07.33.55:794][861]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/CityColor/Texture/T_Deco_05" FILE="../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Deco_05.uasset" SILENT=true
+[2026.07.05-07.33.55:935][861]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_Deco_054120CC864AAF1FBA7CE32A9A4F4825EF.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Deco_05.uasset'
+[2026.07.05-07.33.55:939][861]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/CityColor/Texture/T_Deco_06" FILE="../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Deco_06.uasset" SILENT=true
+[2026.07.05-07.33.56:157][861]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_Deco_065BC6C09C4593A279779B89B7A418FD54.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Deco_06.uasset'
+[2026.07.05-07.33.56:171][861]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/CityColor/Texture/T_Deco_08" FILE="../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Deco_08.uasset" SILENT=true
+[2026.07.05-07.33.56:344][861]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_Deco_086C405E384EC973998A2B45BE6E45A884.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Deco_08.uasset'
+[2026.07.05-07.33.56:349][861]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/CityColor/Texture/T_decoLaun" FILE="../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_decoLaun.uasset" SILENT=true
+[2026.07.05-07.33.56:587][861]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_decoLaunEFCEE576479A57B894A24E886F5FA232.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_decoLaun.uasset'
+[2026.07.05-07.33.56:603][861]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/CityColor/Texture/T_Door_03" FILE="../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Door_03.uasset" SILENT=true
+[2026.07.05-07.33.56:859][861]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_Door_03D408AC024EBF5DC8A1D57CB2E823C237.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Door_03.uasset'
+[2026.07.05-07.33.56:881][861]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/CityColor/Texture/T_Wash_15" FILE="../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Wash_15.uasset" SILENT=true
+[2026.07.05-07.33.57:114][861]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/T_Wash_1526D2DFC04D13B6DEC533F9827CD2EB0D.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Texture/T_Wash_15.uasset'
+[2026.07.05-07.33.57:144][861]AssetCheck: New page: 资产保存：多个资产
+[2026.07.05-07.33.57:144][861]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_Wash_15.T_Wash_15
+[2026.07.05-07.33.57:144][861]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_Door_03.T_Door_03
+[2026.07.05-07.33.57:144][861]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_Deco_02.T_Deco_02
+[2026.07.05-07.33.57:144][861]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_Deco_05.T_Deco_05
+[2026.07.05-07.33.57:144][861]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_Deco_06.T_Deco_06
+[2026.07.05-07.33.57:144][861]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_Deco_08.T_Deco_08
+[2026.07.05-07.33.57:144][861]LogContentValidation: Display: 正在验证Texture2D /Game/CityColor/Texture/T_decoLaun.T_decoLaun
+[2026.07.05-07.34.12:712][484]MapCheck: New page: 地图检测
+[2026.07.05-07.34.12:783][484]Cmd: MAP REBUILD ALLVISIBLE
+[2026.07.05-07.34.12:787][484]LogEditorServer: Rebuildmap Clear paths rebuilt
+[2026.07.05-07.34.12:845][484]LogWorld: UWorld::CleanupWorld for model, bSessionEnded=true, bCleanupResources=false
+[2026.07.05-07.34.12:880][484]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-07.34.12:880][484]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[0] invalid
+[2026.07.05-07.34.12:880][484]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-07.34.12:880][484]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[1] invalid
+[2026.07.05-07.34.12:880][484]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-07.34.12:880][484]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[2] invalid
+[2026.07.05-07.34.12:880][484]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-07.34.12:880][484]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[3] invalid
+[2026.07.05-07.34.12:880][484]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-07.34.12:880][484]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[4] invalid
+[2026.07.05-07.34.12:880][484]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-07.34.12:880][484]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[5] invalid
+[2026.07.05-07.34.12:940][484]LogNavigationDataBuild: Display: UNavigationSystemV1::Build started...
+[2026.07.05-07.34.12:941][484]LogNavigationDataBuild: Display:    Building navigation data using PHYSICS_INTERFACE_PHYSX.
+[2026.07.05-07.34.12:941][484]LogNavigationDataBuild: Display:    Building navigation data using WITH_PHYSX.
+[2026.07.05-07.34.13:015][484]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
+[2026.07.05-07.34.13:212][484]LogLevel: Display: Export Material TexCoord Scales took 0.186 seconds.
+[2026.07.05-07.34.14:680][484]TextureStreamingBuild: Display: Build Texture Streaming took 1.469 seconds.
+[2026.07.05-07.34.14:690][484]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2026.07.05-07.34.14:717][484]LightingResults: New page: 光照构建 - 2026年7月5日 下午11:34:14
+[2026.07.05-07.34.14:851][484]LogSwarmInterface: [OpenConnection] Registering TCP channel ...
+[2026.07.05-07.34.14:870][484]LogSwarmInterface: [OpenConnection] Connecting to agent ...
+[2026.07.05-07.34.14:901][484]LogSwarmInterface: [TryOpenConnection] Testing the Agent
+[2026.07.05-07.34.14:911][484]LogSwarmInterface: [TryOpenConnection] Opening Connection to Agent
+[2026.07.05-07.34.14:911][484]LogSwarmInterface: [TryOpenConnection] Local Process ID is 7360
+[2026.07.05-07.34.19:542][484]LogStaticLightingSystem: Running Lightmass w/ ImmediateImport mode ENABLED
+[2026.07.05-07.34.19:543][484]LogStaticLightingSystem: Running Lightmass w/ ImmediateProcess mode ENABLED
+[2026.07.05-07.34.19:543][484]LogStaticLightingSystem: Running Lightmass w/ Sorting mode ENABLED
+[2026.07.05-07.34.19:543][484]LogStaticLightingSystem: Running Lightmass w/ Mapping paddings ENABLED
+[2026.07.05-07.34.19:543][484]LogStaticLightingSystem: Running Lightmass w/ Mapping debug paddings DISABLED
+[2026.07.05-07.34.57:827][484]Cmd: MAP CHECK DONTDISPLAYDIALOG
+[2026.07.05-07.34.57:830][484]MapCheck: New page: model - 2026年7月5日 下午11:34:57
+[2026.07.05-07.34.57:841][484]MapCheck: 地图检测完成：0个错误、0个警告、完成用时10.852毫秒。
+[2026.07.05-07.34.57:852][484]LogEditorBuildUtils: Build time 0:45
+[2026.07.05-07.34.58:544][490]LogMaterial: Display: Missing cached shadermap for FLightmassMaterialRenderer MI_Deco_03 in PCD3D_SM5, Default, SM5 (DDC key hash: 8A4BADF0284B43D3968E1A9E3EF6569FA6037256), compiling. 
+[2026.07.05-07.34.58:591][490]LogShaderCompilers: Display: Submitted 2 shader compile jobs with 'Low' priority
+[2026.07.05-07.34.58:598][490]LogMaterial: Display: Missing cached shadermap for FLightmassMaterialRenderer MI_Deco_03 in PCD3D_SM5, Default, SM5 (DDC key hash: 662C8796B7ADC69E9D8E67D8BE122BA49244B452), compiling. 
+[2026.07.05-07.34.58:613][490]LogShaderCompilers: Display: Worker (1/5): shaders left to compile 2
+[2026.07.05-07.34.58:613][490]LogShaderCompilers: Display: Worker (2/5): shaders left to compile 1
+[2026.07.05-07.34.58:613][490]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'Low' priority
+[2026.07.05-07.34.58:613][490]LogShaderCompilers: Display: Submitted 2 shader compile jobs with 'Low' priority
+[2026.07.05-07.34.58:664][493]LogShaderCompilers: Display: Worker (3/5): shaders left to compile 2
+[2026.07.05-07.34.58:664][493]LogShaderCompilers: Display: Worker (4/5): shaders left to compile 1
+[2026.07.05-07.34.58:665][493]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'Low' priority
+[2026.07.05-07.34.59:857][496]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.07.05-07.34.59:857][496]LogShaderCompilers: Display: Total job queries 50, among them cache hits 0 (0.00%)
+[2026.07.05-07.34.59:857][496]LogShaderCompilers: Display: Tracking 50 distinct input hashes that result in 36 distinct outputs (72.00%)
+[2026.07.05-07.34.59:857][496]LogShaderCompilers: Display: RAM used: 0.36 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.04%
+[2026.07.05-07.34.59:857][496]LogShaderCompilers: Display: ================================================
+[2026.07.05-07.35.01:575][574]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2026.07.05-07.35.47:223][389]LogUObjectHash: Compacting FUObjectHashTables data took   0.63ms
+[2026.07.05-07.35.47:397][389]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/model_Auto59171DBBE47DE979806E5FB87E553C381.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/Autosaves/Game/CityColor/Map/model_Auto5.umap'
+[2026.07.05-07.35.47:405][389]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/CityColor/Map/model' took 0.191
+[2026.07.05-07.35.47:405][389]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.191
+[2026.07.05-07.42.35:551][964]LightingResults: Warning: SM_Basket002 对象拥有重叠的UV。
+[2026.07.05-07.42.35:551][964]LightingResults: SM_Basket002 Lightmap UV are overlapping by 4.6%. Please adjust content - Enable Error Coloring to visualize.
+[2026.07.05-07.43.06:041][992]LightingResults: Warning: SM_Cloth008 对象拥有重叠的UV。
+[2026.07.05-07.43.06:041][992]LightingResults: SM_Cloth008 Lightmap UV are overlapping by 1.6%. Please adjust content - Enable Error Coloring to visualize.
+[2026.07.05-07.48.25:339][216]LightingResults: Warning: SM_Cloth006 对象拥有重叠的UV。
+[2026.07.05-07.48.25:339][216]LightingResults: SM_Cloth006 Lightmap UV are overlapping by 13.0%. Please adjust content - Enable Error Coloring to visualize.
+[2026.07.05-07.48.48:003][867]LightingResults: Warning: SM_Cloth004 对象拥有重叠的UV。
+[2026.07.05-07.48.48:003][867]LightingResults: SM_Cloth004 Lightmap UV are overlapping by 4.8%. Please adjust content - Enable Error Coloring to visualize.
+[2026.07.05-07.48.55:382][459]LightingResults: Warning: SM_Cloth002 对象拥有重叠的UV。
+[2026.07.05-07.48.55:382][459]LightingResults: SM_Cloth002 Lightmap UV are overlapping by 8.1%. Please adjust content - Enable Error Coloring to visualize.
+[2026.07.05-07.48.56:879][585]Job is a success!
+[2026.07.05-07.48.57:136][586]LogVolumetricLightmapImport: Imported Volumetric Lightmap in 0.024s
+[2026.07.05-07.48.57:136][586]LogVolumetricLightmapImport:      Indirection Texture 16x16x16 = 0.0Mb
+[2026.07.05-07.48.57:136][586]LogVolumetricLightmapImport:      BrickData (all levels) 0.0Mb
+[2026.07.05-07.48.57:136][586]LogVolumetricLightmapImport:      Bricks at depth
+[2026.07.05-07.48.57:136][586]LogVolumetricLightmapImport:          0: 33.3% covering 100.0% of volume
+[2026.07.05-07.48.57:136][586]LogVolumetricLightmapImport:          1: 33.3% covering 1.6% of volume
+[2026.07.05-07.48.57:136][586]LogVolumetricLightmapImport:          2: 33.3% covering 0.0% of volume
+[2026.07.05-07.48.57:136][586]LogVolumetricLightmapImport:      Bricks in each level
+[2026.07.05-07.48.57:136][586]LogVolumetricLightmapImport:          model 			 3 bricks 	 100.0% (Persistent Level)
+[2026.07.05-07.48.58:410][586]LogTexture: Display: 正在编译纹理：HQ_Lightmap0_1（BGRA8、2048X2048）
+[2026.07.05-07.48.58:410][586]LogTexture: Display: 正在编译纹理：LQ_Lightmap_0_1（BGRA8、2048X2048）
+[2026.07.05-07.48.58:410][586]LogTexture: Display: 正在编译纹理：LQ_Lightmap_0_2（BGRA8、1024X1024）
+[2026.07.05-07.48.58:410][586]LogTexture: Display: 正在编译纹理：HQ_Lightmap0_2（BGRA8、1024X1024）
+[2026.07.05-07.48.58:410][586]LogTexture: Display: 正在编译纹理：HQ_Lightmap0_3（BGRA8、1024X1024）
+[2026.07.05-07.48.58:410][586]LogTexture: Display: 正在编译纹理：LQ_Lightmap_0_3（BGRA8、1024X1024）
+[2026.07.05-07.48.58:410][586]LogTexture: Display: 正在编译纹理：HQ_Lightmap0_4（BGRA8、1024X1024）
+[2026.07.05-07.48.58:410][586]LogTexture: Display: 正在编译纹理：LQ_Lightmap_0_4（BGRA8、1024X1024）
+[2026.07.05-07.48.58:410][586]LogTexture: Display: 正在编译纹理：HQ_Lightmap0_5（BGRA8、1024X1024）
+[2026.07.05-07.48.58:410][586]LogTexture: Display: 正在编译纹理：LQ_Lightmap_0_5（BGRA8、1024X1024）
+[2026.07.05-07.48.58:410][586]LogTexture: Display: 正在编译纹理：HQ_Lightmap1_6（BGRA8、128X128）
+[2026.07.05-07.48.58:410][586]LogTexture: Display: 正在编译纹理：LQ_Lightmap_1_6（BGRA8、128X128）
+[2026.07.05-07.48.58:745][586]LogTexture: Display: 正在编译纹理：ShadowMapTexture2D_0（BGRA8、1024X1024）
+[2026.07.05-07.48.58:745][586]Lightmass on 备用机: 13:56 min total, 12.0 sec importing, 1.33 sec setup, 7:07 min photons, 6:35 min processing, 0 ms extra exporting [83/83 mappings]. Threads: 46:05 min total, 21:34 min processing.
+[2026.07.05-07.48.58:760][586]LogStaticLightingSystem: model_BuiltData storing lightmap data for 83 meshes in 9 LightmapResourceClusters (9.2 Meshes per cluster).
+[2026.07.05-07.48.58:868][586]LogUObjectHash: Compacting FUObjectHashTables data took   1.05ms
+[2026.07.05-07.48.58:939][586]LogStaticLightingSystem: Illumination: 14:44 min (797 ms encoding lightmaps, 266 ms encoding shadowmaps)
+[2026.07.05-07.48.58:939][586]LogStaticLightingSystem: Lightmap texture memory:  85.5 MB (85.5 MB streaming, 0.0 MB non-streaming), 12 textures
+[2026.07.05-07.48.58:939][586]LogStaticLightingSystem: Shadowmap texture memory: 5.3 MB (5.3 MB streaming, 0.0 MB non-streaming), 1 textures
+[2026.07.05-07.48.59:100][586]DumpUnbuiltLightIteractions
+[2026.07.05-07.48.59:100][586]Lights with unbuilt interactions: 0
+[2026.07.05-07.48.59:100][586]
+[2026.07.05-07.48.59:100][586]Primitives with unbuilt interactions: 0
+[2026.07.05-07.48.59:148][586]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.07.05-07.48.59:148][586]LogShaderCompilers: Display: Total job queries 50, among them cache hits 0 (0.00%)
+[2026.07.05-07.48.59:148][586]LogShaderCompilers: Display: Tracking 50 distinct input hashes that result in 36 distinct outputs (72.00%)
+[2026.07.05-07.48.59:149][586]LogShaderCompilers: Display: RAM used: 0.36 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.04%
+[2026.07.05-07.48.59:149][586]LogShaderCompilers: Display: ================================================
+[2026.07.05-07.48.59:457][586]LogTexture: Display: 正在编译纹理：NewReflectionComponentTextureD81F9BB042E1DE8F76AE74A3F221257E（BGRA8、128X128）
+[2026.07.05-07.48.59:604][587]Cmd: MAP CHECK NOTIFYRESULTS
+[2026.07.05-07.48.59:604][587]MapCheck: New page: model - 2026年7月5日 下午11:48:59
+[2026.07.05-07.48.59:607][587]MapCheck: 地图检测完成：0个错误、0个警告、完成用时2.518毫秒。
+[2026.07.05-07.49.08:666][554]LogUObjectHash: Compacting FUObjectHashTables data took   0.72ms
+[2026.07.05-07.49.08:676][554]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/CityColor/Map/model' took 0.019
+[2026.07.05-07.56.59:925][696]LogSlate: Window '消息日志' being destroyed
+[2026.07.05-07.56.59:934][696]LogSlate: Window '消息日志' being destroyed
+[2026.07.05-07.57.07:792][490]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2026.07.05-07.57.09:374][490]LogSlate: Window '保存内容' being destroyed
+[2026.07.05-07.57.09:466][490]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
+[2026.07.05-07.57.09:536][490]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/model394F6B07403F95F660CE699B6DBEF933.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Map/model.umap'
+[2026.07.05-07.57.09:542][490]LogFileHelpers: Saving map 'model' took 0.084
+[2026.07.05-07.57.10:199][490]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/model_BuiltDataC8ACE3184AEE9D0199653B9AFB094F33.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Map/model_BuiltData.uasset'
+[2026.07.05-07.57.10:870][490]LogSavePackage: Moving '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Saved/model_BuiltData9A2D8D774F3201E82EE6A49034802DCF.tmp' to '../../../../../../Users/Administrator/Downloads/xyg-ysm1/YSMXYGZ-Vol2-main/Content/CityColor/Map/model_BuiltData.uasset'
+[2026.07.05-07.57.10:921][490]AssetCheck: New page: 资产保存：多个资产
+[2026.07.05-07.57.10:921][490]LogContentValidation: Display: 正在验证MapBuildDataRegistry /Game/CityColor/Map/model_BuiltData.model_BuiltData
+[2026.07.05-07.57.10:921][490]LogContentValidation: Display: 正在验证World /Game/CityColor/Map/model.model
+[2026.07.05-07.57.38:440][659]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.07.05-07.57.38:441][659]PIE: New page: PIE会话：model（2026年7月5日 下午11:57:38）
+[2026.07.05-07.57.38:474][659]LogOnline: OSS: Creating online subsystem instance for: NULL
+[2026.07.05-07.57.38:480][659]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+[2026.07.05-07.57.38:483][659]LogPlayLevel: Creating play world package: /Game/CityColor/Map/UEDPIE_0_model
+[2026.07.05-07.57.38:528][659]LogPlayLevel: PIE: StaticDuplicateObject took: (0.041158s)
+[2026.07.05-07.57.38:539][659]LogAIModule: Creating AISystem for world model
+[2026.07.05-07.57.38:544][659]LogPlayLevel: PIE: World Init took: (0.015592s)
+[2026.07.05-07.57.38:545][659]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/CityColor/Map/model.model to /Game/CityColor/Map/UEDPIE_0_model.model (0.063011s)
+[2026.07.05-07.57.38:555][659]LogUObjectHash: Compacting FUObjectHashTables data took   0.82ms
+[2026.07.05-07.57.38:562][659]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2026.07.05-07.57.38:562][659]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.07.05-07.57.38:563][659]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.07.05-07.57.38:563][659]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.07.05-07.57.38:563][659]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.07.05-07.57.38:563][659]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.07.05-07.57.38:563][659]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.07.05-07.57.38:563][659]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.07.05-07.57.38:563][659]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.07.05-07.57.38:567][659]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.07.05-07.57.38:567][659]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.07.05-07.57.38:567][659]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.07.05-07.57.38:567][659]LogAudioMixer: Display: Initializing audio mixer.
+[2026.07.05-07.57.38:577][659]LogAudioMixer: Display: 0: FrontLeft
+[2026.07.05-07.57.38:577][659]LogAudioMixer: Display: 1: FrontRight
+[2026.07.05-07.57.38:597][659]LogAudioMixer: Display: Using Audio Device 2270W (NVIDIA High Definition Audio)
+[2026.07.05-07.57.38:598][659]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.07.05-07.57.38:598][659]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.07.05-07.57.38:598][659]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.07.05-07.57.38:626][659]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2026.07.05-07.57.38:626][659]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2026.07.05-07.57.38:626][659]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2026.07.05-07.57.38:628][659]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2026.07.05-07.57.38:628][659]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2026.07.05-07.57.38:628][659]LogInit: FAudioDevice initialized.
+[2026.07.05-07.57.38:628][659]LogAudio: Display: Audio Device (ID: 2) registered with world 'model'.
+[2026.07.05-07.57.38:705][659]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.07.05-07.57.38:717][659]LogLoad: Game class is 'GameModeBase'
+[2026.07.05-07.57.38:743][659]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-07.57.38:743][659]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[0] invalid
+[2026.07.05-07.57.38:743][659]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-07.57.38:743][659]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[1] invalid
+[2026.07.05-07.57.38:743][659]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-07.57.38:744][659]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[2] invalid
+[2026.07.05-07.57.38:744][659]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-07.57.38:744][659]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[3] invalid
+[2026.07.05-07.57.38:744][659]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-07.57.38:744][659]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[4] invalid
+[2026.07.05-07.57.38:744][659]LogPhysics: Warning: PopulatePhysXGeometryAndTransform(Convex): ConvexElem is missing ConvexMesh
+[2026.07.05-07.57.38:744][659]LogPhysics: Warning: ForeachShape(Convex): ScaledElem[5] invalid
+[2026.07.05-07.57.38:750][659]LogWorld: Bringing World /Game/CityColor/Map/UEDPIE_0_model.model up for play (max tick rate 0) at 2026.07.05-15.57.38
+[2026.07.05-07.57.38:752][659]LogOutputDevice: Warning: 
+
+Script Stack (0 frames):
+
+[2026.07.05-07.57.38:901][659]LogStats: FPlatformStackWalk::StackWalkAndDump -  0.148 s
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: === Handled ensure: ===
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: 
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: Ensure condition failed: Class.IsValid() [File:D:/Build/++UE4/Sync/Engine/Source/Runtime/Engine/Private/UserInterface/InputSettings.cpp] [Line: 460]
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: Invalid InputComponent class in Input Settings. Manual reset required.
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: Stack: 
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7fb51e99 UE4Editor-Engine.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7f366373 UE4Editor-Engine.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7e930454 UE4Editor-Engine.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7e942da8 UE4Editor-Engine.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7f3e461d UE4Editor-Engine.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7e77e979 UE4Editor-Engine.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7c172c45 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7c19622f UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7c17397d UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7c1b3772 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7c1b6d31 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7c1b65f8 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7bc10c8c UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffa7c512ba6 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ff7f22c87a0 UE4Editor.exe!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ff7f22e0fcc UE4Editor.exe!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ff7f22e10ba UE4Editor.exe!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ff7f22e40dd UE4Editor.exe!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ff7f22f5984 UE4Editor.exe!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ff7f22f853a UE4Editor.exe!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffb12467344 KERNEL32.DLL!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: [Callstack] 0x00007ffb133226b1 ntdll.dll!UnknownFunction []
+[2026.07.05-07.57.38:901][659]LogOutputDevice: Error: 
